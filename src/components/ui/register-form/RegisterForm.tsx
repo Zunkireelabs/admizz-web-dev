@@ -115,7 +115,15 @@ const FIELDS = [
   "Medical & Pharmacy",
 ];
 
-const HEAR_OPTIONS = ["Student referral", "Social media", "Seminar / Event", "Direct / Google"] as const;
+const HEAR_OPTIONS = ["Student referral", "Social media", "Seminar / Event", "Direct / Google", "Promoter", "Branch", "Employee"] as const;
+/** Options that ask for a name (typed into hearAboutReferrer) and send it as "<Option>: <name>". */
+const HEAR_NAME_OPTIONS = {
+  "Promoter": { label: "Promoter's name", placeholder: "Enter their full name" },
+  "Branch": { label: "Which branch?", placeholder: "Enter the branch name" },
+  "Employee": { label: "Employee's name", placeholder: "Enter their full name" },
+} as const;
+type HearNameOption = keyof typeof HEAR_NAME_OPTIONS;
+const isHearNameOption = (v: string): v is HearNameOption => v in HEAR_NAME_OPTIONS;
 const SOCIAL_OPTIONS = ["Facebook", "Instagram", "TikTok", "LinkedIn"] as const;
 
 /* ------------------------------------------------------------------ */
@@ -137,7 +145,7 @@ function isStepValid(step: number, form: FormData): boolean {
   }
   if (step === 2) {
     if (!form.hearAbout) return false;
-    if (form.hearAbout === "Student referral" && form.hearAboutReferrer.trim().length < 2) return false;
+    if ((form.hearAbout === "Student referral" || isHearNameOption(form.hearAbout)) && form.hearAboutReferrer.trim().length < 2) return false;
     if (form.hearAbout === "Social media" && !form.hearAboutSocial) return false;
     return true;
   }
@@ -573,6 +581,99 @@ function Step2({
   );
 }
 
+/** One "Where did you hear about us?" option button (same look as the original four). */
+function HearOptionButton({ opt, icon, selected, onPick }: { opt: string; icon: React.ReactNode; selected: boolean; onPick: () => void }) {
+  return (
+    <motion.button
+      type="button"
+      onClick={onPick}
+      whileTap={{ scale: 0.95 }}
+      animate={selected ? { scale: [1, 1.03, 1] } : { scale: 1 }}
+      transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+      className="rounded-xl px-3 py-3.5 text-[13px] font-semibold text-left transition-all duration-200"
+      style={{
+        background: selected ? "#FDED22" : "#FFFFFF",
+        color: selected ? "#001353" : "#374151",
+        border: `1.5px solid ${selected ? "#e8d800" : "#E0E6F2"}`,
+        boxShadow: selected ? "0 4px 16px rgba(253,237,34,0.40)" : "0 1px 4px rgba(0,0,0,0.06)",
+      }}
+    >
+      <div className="flex items-center gap-2">
+        <span style={{ color: selected ? "#001353" : "#9CA3AF" }}>{icon}</span>
+        <span className="leading-tight">{opt}</span>
+        <AnimatePresence>
+          {selected && (
+            <motion.svg key="check" className="ml-auto flex-shrink-0"
+              initial={{ opacity: 0, scale: 0.4 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.4 }}
+              transition={{ duration: 0.18 }}
+              width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#001353" strokeWidth="3"
+              strokeLinecap="round" strokeLinejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12" />
+            </motion.svg>
+          )}
+        </AnimatePresence>
+      </div>
+    </motion.button>
+  );
+}
+
+/** The yellow name panel under a selected option (same as "Who referred you?"). */
+function HearNamePanel({ id, label, placeholder, value, onChange }: { id: string; label: string; placeholder: string; value: string; onChange: (v: string) => void }) {
+  return (
+    <motion.div
+      key={id}
+      initial={{ opacity: 0, height: 0 }}
+      animate={{ opacity: 1, height: "auto" }}
+      exit={{ opacity: 0, height: 0 }}
+      transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+      style={{ overflow: "hidden" }}
+    >
+      <div className="rounded-xl overflow-hidden" style={{ border: "1.5px solid #E8D800", background: "#FFFDE7" }}>
+        <div className="flex items-center gap-2 px-3 pt-2.5 pb-1">
+          <svg className="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="#A86E0E" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+            <circle cx="12" cy="12" r="10" /><line x1="12" y1="8" x2="12" y2="12" /><line x1="12" y1="16" x2="12.01" y2="16" />
+          </svg>
+          <span className="text-[10px] font-bold uppercase tracking-[0.12em]" style={{ color: "#A86E0E" }}>{label}</span>
+        </div>
+        <div className="px-2 pb-2">
+          <input
+            type="text"
+            value={value}
+            onChange={(e) => onChange(e.target.value)}
+            placeholder={placeholder}
+            autoFocus
+            className="w-full rounded-lg px-3 py-2.5 text-[14px] outline-none transition-all duration-200"
+            style={{
+              border: `1.5px solid ${value.trim().length >= 2 ? "#e8d800" : "#F0E68C"}`,
+              color: "#0D1282",
+              background: "#FFFFFF",
+            }}
+          />
+        </div>
+      </div>
+    </motion.div>
+  );
+}
+
+const HEAR_NEW_ICONS: Record<HearNameOption, React.ReactNode> = {
+  "Promoter": (
+    <svg className="w-[18px] h-[18px] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z" /><path d="M15.5 8.5a5 5 0 0 1 0 7" /><path d="M18.5 5.5a9 9 0 0 1 0 13" />
+    </svg>
+  ),
+  "Branch": (
+    <svg className="w-[18px] h-[18px] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="4" y="2" width="16" height="20" rx="2" /><path d="M9 22v-4h6v4" /><path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01" />
+    </svg>
+  ),
+  "Employee": (
+    <svg className="w-[18px] h-[18px] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+    </svg>
+  ),
+};
+
 function Step3({ form, set, firstName, theme }: { form: FormData; set: (p: Partial<FormData>) => void; firstName: string; theme: StepTheme }) {
   return (
     <div>
@@ -801,6 +902,32 @@ function Step3({ form, set, firstName, theme }: { form: FormData; set: (p: Parti
             );
           })}
         </div>
+
+        {/* Row 3: Promoter + Branch — a name box slots in under the selected one */}
+        <div className="grid grid-cols-2 gap-2">
+          {(["Promoter", "Branch"] as const).map((opt) => (
+            <HearOptionButton key={opt} opt={opt} icon={HEAR_NEW_ICONS[opt]} selected={form.hearAbout === opt}
+              onPick={() => set({ hearAbout: opt, hearAboutReferrer: "", hearAboutSocial: "" })} />
+          ))}
+        </div>
+        <AnimatePresence initial={false}>
+          {(form.hearAbout === "Promoter" || form.hearAbout === "Branch") && (
+            <HearNamePanel id={`hear-name-${form.hearAbout}`} {...HEAR_NAME_OPTIONS[form.hearAbout]}
+              value={form.hearAboutReferrer} onChange={(v) => set({ hearAboutReferrer: v })} />
+          )}
+        </AnimatePresence>
+
+        {/* Row 4: Employee */}
+        <div className="grid grid-cols-2 gap-2">
+          <HearOptionButton opt="Employee" icon={HEAR_NEW_ICONS.Employee} selected={form.hearAbout === "Employee"}
+            onPick={() => set({ hearAbout: "Employee", hearAboutReferrer: "", hearAboutSocial: "" })} />
+        </div>
+        <AnimatePresence initial={false}>
+          {form.hearAbout === "Employee" && (
+            <HearNamePanel id="hear-name-Employee" {...HEAR_NAME_OPTIONS.Employee}
+              value={form.hearAboutReferrer} onChange={(v) => set({ hearAboutReferrer: v })} />
+          )}
+        </AnimatePresence>
       </div>
     </div>
   );
@@ -883,8 +1010,8 @@ export default function RegisterForm({ onStepChange, onSubmitSuccess, hideIntern
   };
 
   const buildHearAbout = (payload: FormData): string => {
-    if (payload.hearAbout === "Student referral")
-      return `Student referral${payload.hearAboutReferrer.trim() ? `: ${payload.hearAboutReferrer.trim()}` : ""}`;
+    if (payload.hearAbout === "Student referral" || isHearNameOption(payload.hearAbout))
+      return `${payload.hearAbout}${payload.hearAboutReferrer.trim() ? `: ${payload.hearAboutReferrer.trim()}` : ""}`;
     if (payload.hearAbout === "Social media")
       return `Social media${payload.hearAboutSocial ? `: ${payload.hearAboutSocial}` : ""}`;
     return payload.hearAbout;
