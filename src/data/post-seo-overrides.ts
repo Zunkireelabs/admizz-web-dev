@@ -332,4 +332,8 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     title: "UK Intake 2027: Timeline for Nepali Students | Admizz",
     description: "UK intake 2027: September is the main intake, with January, May and some autumn starts. Admizz Education covers visa timing, the 28-day funds rule and dates.",
   },
+  "abertay-university-courses-fees-international-2027": {
+    title: "Abertay University Tuition Fees for International Students",
+    description: "Abertay University tuition fees for international students (2027/28): undergraduates £16,950–£17,950/year, postgraduates £18,950–£19,950/year. Dundee-based.",
+  },
 };
