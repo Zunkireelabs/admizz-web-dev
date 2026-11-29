@@ -10,9 +10,9 @@ import LazyMount from "@/components/LazyMount";
 import { ADMIZZ_STATS } from "@/lib/admizz-stats";
 
 export const metadata: Metadata = {
-  title: "Admizz Education: Study Abroad Partner & Test Prep",
+  title: "Admizz Study Abroad Partner - Visa, Test & Coaching",
   description:
-    "Admizz Education is your study abroad partner, offering test prep, career counseling, scholarship support and visa assistance for 100+ global universities.",
+    "Admizz Education is your study abroad partner providing expert visa guidance, test prep, career counseling & scholarship support for 100+ global universities.",
   alternates: {
     canonical: "https://admizzeducation.com/",
   },
