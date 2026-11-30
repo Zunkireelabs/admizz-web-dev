@@ -33,6 +33,10 @@ const post = {
       "heading": "What should Nepali students do now?",
       "body": "- **Apply only through the official portal.** The Ministry's notice warns against misinformation from consultancies.\n- **Read the document list for your level.** The FAQ has one for each level.\n- **Check your course against the not-issued list.** Do this before you accept an offer.\n- **Keep your NOC details matching your offer.** Banks check the institution, subject and level against it.\n- **Watch for portal messages.** If you are not among the students who can collect the NOC without being present, the portal tells you what to do.\n\nFor the next step after your NOC, read our guide to [sending tuition abroad from Nepal](/nrb-foreign-exchange-rules-students-nepal-2026). If you want a counselor to review your documents, [book a free consultation](/register)."
     },
+      /* SEOAI:INTERNALLINKS:START */
+      { heading: "Related guides", body: "- [study abroad](https://admizzeducation.com/unlock-your-future-the-rising-trend-of-higher-education-abroad)" },
+      /* SEOAI:INTERNALLINKS:END */
+    
     {
       "heading": "Sources",
       "body": "- [Ministry of Education NOC portal](https://noc.moest.gov.np)\n- [NOC portal FAQ (restricted countries, levels not issued, documents)](https://nocbackend.moest.gov.np/api/faqs/all)\n- [Ministry notice on the NOC portal, ref. 83/84, August 2026 (image)](https://nocfiles.moest.gov.np/noc/uploads/notices/image/epEJzB476rcqMhQ6FMViyBqm39ktfcXUTd7IBA6z.jpg)\n\nThe notice is in Nepali, and the quotes above are our translation. Rules and portal pages change, so confirm everything on the portal before you apply. This guide was checked in November 2026."
