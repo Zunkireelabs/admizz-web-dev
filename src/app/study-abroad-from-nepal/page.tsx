@@ -19,7 +19,7 @@ const post = {
     },
     {
       "heading": "Step 2: Apply to universities",
-      "body": "Shortlist courses, check entry requirements and apply. For UK study, check the marks each university expects. See the [GPA guide](/gpa-required-study-uk-from-nepal-2027) and the [intake timeline](/uk-intake-timeline-Nepalese-students-2027).\n\nMany universities ask for a deposit before they issue the document you need for your visa. A deposit you have paid is normally deducted from the tuition you must show, so ask each university how it works."
+      "body": "Shortlist courses, check entry requirements and apply. For UK study, check the marks each university expects. See the [GPA guide](/gpa-required-study-uk-from-nepal-2027) and the intake timeline.\n\nMany universities ask for a deposit before they issue the document you need for your visa. A deposit you have paid is normally deducted from the tuition you must show, so ask each university how it works."
     },
     {
       "heading": "Step 3: Prove your English level",
@@ -51,7 +51,7 @@ const post = {
     },
     {
       "heading": "Common mistakes to avoid",
-      "body": "- Starting the funds window too late\n- Choosing a country without checking the current rules\n- Documents that do not match each other\n- Relying on an advisor for guarantees nobody can give\n- Missing English test or deposit deadlines\n\nIf you use a partner, check it first. Our [checklist for choosing a genuine study abroad partner](/how-to-choose-genuine-education-partner-nepal-2026) has ten questions to ask."
+      "body": "- Starting the funds window too late\n- Choosing a country without checking the current rules\n- Documents that do not match each other\n- Relying on an advisor for guarantees nobody can give\n- Missing English test or deposit deadlines\n\nIf you use a partner, check it first. Our checklist for choosing a genuine study abroad partner has ten questions to ask."
     },
     {
       "heading": "How Admizz Education can help",
