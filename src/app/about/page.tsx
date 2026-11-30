@@ -1016,6 +1016,8 @@ export default function AboutPage() {
         </div>
       </section>
       <FAQ items={aboutFaqs} />
+{/* SEOAI:INTERNALLINKS:START */}<ul className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 grid gap-3 min-h-[80vh] overflow-x-clip" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: "\n  <li class=\"flex items-center gap-4 rounded-2xl px-4 py-3 gap-6\"><a href=\"https://admizzeducation.com/about-higher-education-in-india\" class=\"hover:text-white hover:underline underline-offset-2\">India</a></li>\n" }} />{/* SEOAI:INTERNALLINKS:END */}
+
     </main>
   );
 }

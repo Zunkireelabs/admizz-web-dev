@@ -5,7 +5,11 @@ import { html } from "./content";
 const post = {
   "title": "Chevening Scholarship – Complete Guide for Nepali Students",
   "slug": "chevening-scholarship-complete-guide-for-nepali-students",
-  "sections": [],
+  "sections": [
+      /* SEOAI:INTERNALLINKS:START */
+      { heading: "Related guides", body: "- [Study Abroad](https://admizzeducation.com/5-benefits-of-studying-in-uae)" },
+      /* SEOAI:INTERNALLINKS:END */
+    ],
   "featuredImage": {
     "url": "/images/blog/sa-8cf72756d3-1200.webp",
     "alt": "Chevening Scholarship – Complete Guide for Nepali Students"
