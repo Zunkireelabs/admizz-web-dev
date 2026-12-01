@@ -50,7 +50,6 @@ export default function ContactPage() {
   return (
     <main style={{ fontFamily: "'Montserrat', var(--font-montserrat), sans-serif" }}>
       
-{/* SEOAI:INTERNALLINKS:START */}<ul className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 grid gap-3" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: "\n  <li class=\"flex items-center gap-4 rounded-2xl px-4 py-3 gap-6\"><a href=\"https://admizzeducation.com/campaign-uk\" class=\"hover:text-white hover:underline underline-offset-2\">the UK</a></li>\n" }} />{/* SEOAI:INTERNALLINKS:END */}
 <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://admizzeducation.com/" },
