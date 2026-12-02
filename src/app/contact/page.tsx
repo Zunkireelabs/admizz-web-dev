@@ -49,7 +49,8 @@ const contactFaqs = [
 export default function ContactPage() {
   return (
     <main style={{ fontFamily: "'Montserrat', var(--font-montserrat), sans-serif" }}>
-      <BreadcrumbSchema
+      
+<BreadcrumbSchema
         items={[
           { name: "Home", url: "https://admizzeducation.com/" },
           { name: "Contact Us", url: "https://admizzeducation.com/contact" },

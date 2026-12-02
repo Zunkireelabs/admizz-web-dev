@@ -33,8 +33,8 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "London Met fees for international students: 2026–27 tuition starts from £19,500 (UG) and £20,000 (PG) a year, plus a £5,000 Bright Futures fee reduction.",
   },
   "university-of-west-london-courses-international-2027": {
-    title: "University of West London January 2027 Intake and Courses",
-    description: "University of West London courses and January 2027 intake for international students: subjects, campuses, entry requirements, IELTS and how to apply.",
+    title: "University of West London January 2027 Intake & Courses",
+    description: "University of West London January 2027 intake: bachelor's, master's, foundation programs in business, computing, hospitality. IELTS 6.0-6.5. Ealing & Brentford",
   },
   "study-abroad-from-nepal": {
     title: "Study Abroad from Nepal: Countries, Process & Support",

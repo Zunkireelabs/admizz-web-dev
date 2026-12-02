@@ -88,7 +88,6 @@ const pageData: NepalVariantData = {
     { label: "Department of Education: Managed system for international education", url: "https://education.gov.au/managed-system-international-education-2026" },
     { label: "DFAT: Australia Awards in Nepal", url: "https://www.dfat.gov.au/geo/nepal/development-assistance/australia-awards-nepal" },
     { label: "Study Australia: How to apply for your visa", href: "https://www.studyaustralia.gov.au/en/plan-your-move/visa-application-process" },
-    { label: "Study Australia: Student visa application charge increase", href: "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase" },
     { label: "Home Affairs: Fees and charges", href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges" },
     ...DESTINATION_COMPARE_SOURCES.filter((x) => !x.href.includes("studyaustralia")),
   ],

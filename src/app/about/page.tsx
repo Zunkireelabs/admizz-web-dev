@@ -1016,6 +1016,7 @@ export default function AboutPage() {
         </div>
       </section>
       <FAQ items={aboutFaqs} />
+
     </main>
   );
 }
