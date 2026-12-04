@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       "The terms for using admizzeducation.com and Admizz Education's counseling, guides and forms, including accuracy of information and liability.",
     url: "https://admizzeducation.com/terms-of-service",
     siteName: "Admizz Education",
-    images: [{ url: "/images/og/stuyabroad.webp", alt: "Admizz Education" }],
+    images: [{ url: "/images/og/admizz-default.jpg", width: 1200, height: 630, alt: "Study abroad with Admizz Education" }],
     type: "website",
   },
 };
