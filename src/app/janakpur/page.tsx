@@ -11,7 +11,14 @@ export const metadata: Metadata = {
     description: janakpurData.meta.description,
     url: janakpurData.meta.canonical,
     siteName: "Admizz Education",
-    images: [janakpurData.meta.ogImage],
+    images: [
+      {
+        url: janakpurData.meta.ogImage,
+        width: 1200,
+        height: 630,
+        alt: janakpurData.meta.title,
+      },
+    ],
     type: "website",
   },
   twitter: {

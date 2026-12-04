@@ -22,7 +22,14 @@ export const metadata: Metadata = {
       "Admizz Education helps students from Nepal choose a country, prepare for tests, apply to universities and get visa guidance for the UK, USA and more.",
     url: "https://admizzeducation.com/",
     siteName: "Admizz Education",
-    images: ["/images/hero/web-ad.webp"],
+    images: [
+      {
+        url: "/images/og/admizz-default.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Study abroad with Admizz Education",
+      },
+    ],
     type: "website",
   },
 };

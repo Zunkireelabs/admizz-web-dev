@@ -22,7 +22,14 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: URL,
     siteName: "Admizz Education",
-    images: ["/images/og/stuyabroad.webp"],
+    images: [
+      {
+        url: "/images/og/admizz-default.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Study abroad with Admizz Education",
+      },
+    ],
     type: "article",
   },
 };
