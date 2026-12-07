@@ -4,6 +4,7 @@ import GeneratedBlogPost from "@/components/GeneratedBlogPost";
 const post = {
   "title": "COMPEX Scholarship 2026: Exam Dates, Form and Eligibility",
   "slug": "compex-scholarship-2026-complete-guide-for-nepalese-students-to-study-in-india",
+  "relatedSlugs": ["10-interesting-facts-about-india"],
   "sections": [
     {
       "heading": "What is the COMPEX scholarship and who is it for?",
@@ -49,6 +50,7 @@ const post = {
       "heading": "What should Nepali students do now?",
       "body": "- **Do not rely on old month guides.** The 2026 notice came in late August, not April or May.\n- **Prepare your Class 12 marks and papers early.** The marks rules above decide who can apply.\n- **Watch the Embassy website.** It is the only source for a 2027-28 notice.\n- **Apply yourself.** The Embassy rejects applications that come through agents.\n- **Keep a backup plan.** A seat depends on the test, your marks and the Indian institution.\n\nFor other options, see [Study in India from Nepal](/study-in-india-from-nepal) and our guide to [scholarship assistance in Nepal](/scholarship-assistance-in-nepal). To talk to a counselor, [book a free consultation](/register)."
     },
+    
     {
       "heading": "Sources",
       "body": "- [Embassy of India, Kathmandu: COMPEX-2026 notification (PDF, August 27, 2026)](https://www.indembkathmandu.gov.in/storage/press-release/7569148.pdf)\n- [Embassy of India, Kathmandu: revised schedule, mock tests and admit card notice (PDF, September 23, 2026)](https://www.indembkathmandu.gov.in/storage/press-release/6188975.pdf)\n- [Embassy of India, Kathmandu: admit card notice (PDF, September 24, 2026)](https://www.indembkathmandu.gov.in/storage/press-release/1547431.pdf)\n- [Embassy of India, Kathmandu: COMPEX scheme page](https://www.indembkathmandu.gov.in/complex)\n- [Embassy of India, Kathmandu: education and scholarship schemes](https://www.indembkathmandu.gov.in/about-education-and-scholarship)\n- [Embassy of India, Kathmandu: contacts](https://www.indembkathmandu.gov.in/contacts)\n\nDetails taken from the Embassy website in November 2026. Dates, rules and portals change each cycle, so confirm everything on the Embassy site before you apply. This guide was checked in November 2026."
