@@ -4,6 +4,7 @@ import GeneratedBlogPost from "@/components/GeneratedBlogPost";
 const post = {
   "title": "COMPEX Scholarship 2026: Exam Dates, Form and Eligibility",
   "slug": "compex-scholarship-2026-complete-guide-for-nepalese-students-to-study-in-india",
+  "relatedSlugs": ["10-interesting-facts-about-india"],
   "sections": [
     {
       "heading": "What is the COMPEX scholarship and who is it for?",
@@ -49,9 +50,6 @@ const post = {
       "heading": "What should Nepali students do now?",
       "body": "- **Do not rely on old month guides.** The 2026 notice came in late August, not April or May.\n- **Prepare your Class 12 marks and papers early.** The marks rules above decide who can apply.\n- **Watch the Embassy website.** It is the only source for a 2027-28 notice.\n- **Apply yourself.** The Embassy rejects applications that come through agents.\n- **Keep a backup plan.** A seat depends on the test, your marks and the Indian institution.\n\nFor other options, see [Study in India from Nepal](/study-in-india-from-nepal) and our guide to [scholarship assistance in Nepal](/scholarship-assistance-in-nepal). To talk to a counselor, [book a free consultation](/register)."
     },
-      /* SEOAI:INTERNALLINKS:START */
-      { heading: "Related guides", body: "- [Study in India](https://admizzeducation.com/10-interesting-facts-about-india)" },
-      /* SEOAI:INTERNALLINKS:END */
     
     {
       "heading": "Sources",
