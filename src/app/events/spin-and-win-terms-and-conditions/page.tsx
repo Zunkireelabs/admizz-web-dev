@@ -17,7 +17,7 @@ export const metadata: Metadata = {
       "Read the official rules for the Admizz Education Spin & Win campaign — eligibility, prize claim process, and the 30-day redemption window.",
     url: PAGE_URL,
     siteName: "Admizz Education",
-    images: [{ url: "/images/og/stuyabroad.webp", alt: "Admizz Education" }],
+    images: [{ url: "/images/og/admizz-default.jpg", width: 1200, height: 630, alt: "Study abroad with Admizz Education" }],
     type: "website",
   },
 };

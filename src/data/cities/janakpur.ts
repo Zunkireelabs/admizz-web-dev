@@ -13,7 +13,7 @@ export const janakpurData: CityLandingData = {
     description:
       `Janakpur's trusted study abroad consultancy. Local Maithili-speaking counselors, expert visa guidance, scholarships to UK, USA, Australia, Canada and more.`,
     canonical: "https://admizzeducation.com/janakpur",
-    ogImage: "/images/og/stuyabroad.webp",
+    ogImage: "/images/og/cities/study-abroad-from-janakpur.jpg",
   },
 
   hero: {

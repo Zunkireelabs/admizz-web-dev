@@ -13,7 +13,7 @@ export const birgunjData: CityLandingData = {
     description:
       "Study abroad from Birgunj with local counselors who speak Bhojpuri, Maithili, Hindi, Nepali and English. Book a free consultation with Admizz Education.",
     canonical: "https://admizzeducation.com/birgunj",
-    ogImage: "/images/og/stuyabroad.webp",
+    ogImage: "/images/og/cities/study-abroad-from-birgunj.jpg",
   },
 
   hero: {

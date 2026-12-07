@@ -21,7 +21,14 @@ export const metadata: Metadata = {
       "Top education consultancy providing expert study abroad guidance, visa assistance, and career counseling for a brighter future.",
     url: "https://admizzeducation.com/about",
     siteName: "Admizz Education",
-    images: ["/images/og/stuyabroad.webp"],
+    images: [
+      {
+        url: "/images/og/admizz-default.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Study abroad with Admizz Education",
+      },
+    ],
     type: "website",
   },
 };

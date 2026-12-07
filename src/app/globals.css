@@ -182,3 +182,18 @@ html[data-chat-bar] .woot-widget-bubble {
     bottom: var(--chat-window-bottom) !important;
   }
 }
+
+/* Nav sparkle: gold sparks blink on and off */
+.ms-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: ms-blink 2.2s ease-in-out infinite;
+}
+@keyframes ms-blink {
+  0%, 100% { transform: scale(0.2); opacity: 0; }
+  30%, 60% { transform: scale(1); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ms-blink { animation: none; opacity: 1; transform: none; }
+}
