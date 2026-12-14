@@ -21,8 +21,8 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "Admizz Education helps students apply to universities in the UK, USA, Australia, Canada and New Zealand, with guidance on admission, visas and scholarships.",
   },
   "international-scholarships-for-nepalese-students": {
-    title: "Scholarships for Nepali Students: Who Can Apply",
-    description: "Who can apply for international scholarships from Nepal, why they matter and tips to strengthen your application. Support from Admizz Education.",
+    title: "Study Abroad Partner for Nepali Students | Scholarships",
+    description: "Discover scholarships abroad with just your GPA, no tests needed. Admizz Education guides Nepali students through applications, documents, visas, and pre-departure prep.",
   },
   "online-application-vs-application-through-direct-consultancy": {
     title: "Online Application vs Using an Education Consultancy",

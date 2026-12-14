@@ -18,6 +18,8 @@ import AdmizzTrustBox from "@/components/AdmizzTrustBox";
 import BlogPostLayout from "@/components/BlogPostLayout";
 import BreadcrumbSchema from "@/components/ui/BreadcrumbSchema";
 import generatedPostsData from "@/data/generated-posts.json";
+import { getPostBySlug } from "@/lib/blog-content";
+import { urlFor } from "@/lib/image";
 import type { GeneratedPostManifestEntry } from "@/types";
 import { renderMarkdownLite } from "./lib/markdown-lite";
 import { blogH2, blogP, blogFaqQuestion } from "./lib/blog-typography";
@@ -60,6 +62,10 @@ export interface GeneratedBlogPostProps {
   // FAQPage schema only, no visible FAQ section: for a body that already
   // shows its own FAQ.
   faqSchemaOnly?: boolean;
+  // Hand-picked internal links, as the slugs of other posts. They are shown as cards in the SAME Related Articles block
+  // as the automatic picks (curated first, topped up to three), never as a list inside the body. Slugs that do not
+  // resolve to a post are skipped.
+  relatedSlugs?: string[] | null;
 }
 
 const SITE = "https://admizzeducation.com";
@@ -109,6 +115,7 @@ export default function GeneratedBlogPost({
   html,
   content,
   faqSchemaOnly,
+  relatedSlugs,
 }: GeneratedBlogPostProps) {
   // Same "At a Glance" card every other post opens with (see [slug]/page.tsx): hand-written facts when the post has
   // them, otherwise built from data the post already has.
@@ -131,6 +138,30 @@ export default function GeneratedBlogPost({
       })
     : null;
   const related = relatedPosts(slug, categories || []);
+  const dateLabelOf = (iso?: string | null) => (iso ? new Date(iso).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }) : null);
+  const curatedRelated = (relatedSlugs || [])
+    .filter((s, i, all) => s && s !== slug && all.indexOf(s) === i)
+    .map((s) => getPostBySlug(s))
+    .filter((p): p is NonNullable<ReturnType<typeof getPostBySlug>> => Boolean(p))
+    .map((r) => ({
+      slug: r.slug.current,
+      title: r.title,
+      excerpt: r.excerpt,
+      image: r.featuredImage ? urlFor(r.featuredImage).width(600).auto("format").url() : null,
+      imageAlt: r.featuredImage?.alt,
+      categories: r.categories?.map((c) => ({ slug: c.slug.current, title: c.title })),
+      dateLabel: dateLabelOf(r.publishedAt),
+    }));
+  const autoRelated = related.map((r) => ({
+    slug: r.slug,
+    title: r.title,
+    excerpt: r.excerpt,
+    image: r.imageUrl,
+    imageAlt: r.imageAlt,
+    categories: r.categories,
+    dateLabel: dateLabelOf(r.publishedAt),
+  }));
+  const relatedCards = [...curatedRelated, ...autoRelated.filter((a) => !curatedRelated.some((c) => c.slug === a.slug))].slice(0, Math.max(3, curatedRelated.length));
 
   // Same BlogPosting / BreadcrumbList / FAQPage structured data the content-post
   // template emits, built only from this post's own real fields.
@@ -213,17 +244,7 @@ export default function GeneratedBlogPost({
         categories={categories}
         dateLabel={formattedDate}
         featuredImage={featuredImage?.url ? { src: featuredImage.url, alt: featuredImage.alt } : null}
-        related={related.map((r) => ({
-          slug: r.slug,
-          title: r.title,
-          excerpt: r.excerpt,
-          image: r.imageUrl,
-          imageAlt: r.imageAlt,
-          categories: r.categories,
-          dateLabel: r.publishedAt
-            ? new Date(r.publishedAt).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })
-            : null,
-        }))}
+        related={relatedCards}
       >
             {(html || content) && infoBox && infoBox.length > 0 && <ArticleInfoBox items={infoBox} />}
 
