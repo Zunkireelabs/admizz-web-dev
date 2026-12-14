@@ -94,6 +94,7 @@ const staticPages = [
   // Campaign pages
   { path: "/campaign", priority: 0.5, freq: "monthly" },
   { path: "/campaign-uk", priority: 0.5, freq: "monthly" },
+  { path: "/study-abroad/free-counseling-in-kathmandu", priority: 0.5, freq: "monthly" },
   // Event legal pages
   { path: "/events/spin-and-win-terms-and-conditions", priority: 0.3, freq: "yearly" },
   // World Cup 2026 campaign
