@@ -2,6 +2,7 @@
 
 import { useState, useRef, useCallback, useEffect } from "react";
 import { usePathname } from "next/navigation";
+import MatchSparkle from "./MatchSparkle";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -23,7 +24,8 @@ const studyDestinations = [
   { name: "Study in Finland", href: "/study-in-finland", flag: "fi" },
 ];
 
-const navLinks: { name: string; href: string; match?: string[] }[] = [
+const navLinks: { name: string; href: string; match?: string[]; sparkle?: boolean }[] = [
+  { name: "Match Destination", href: "/match-your-destination", sparkle: true },
   { name: "Course Finder", href: "/course-finder", match: ["/course-finder", "/explore-universities"] },
   { name: "About", href: "/about" },
   { name: "Blogs", href: "/blogs" },
@@ -139,6 +141,7 @@ export default function Header() {
                     : "text-slate hover:text-navy"
                 }`}
               >
+                {link.sparkle && <MatchSparkle size={28} className="-my-2 mr-1.5 align-middle" />}
                 {link.name}
               </Link>
             ))}
@@ -238,6 +241,7 @@ export default function Header() {
                 className={`block px-3 py-3 text-[15px] font-medium ${isActive(link) ? "text-blue-royal" : "text-slate hover:text-navy"}`}
                 onClick={() => setMobileOpen(false)}
               >
+                {link.sparkle && <MatchSparkle size={26} className="-my-2 mr-1.5 align-middle" />}
                 {link.name}
               </Link>
             ))}

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: "A live 2-hour IELTS workshop on how the test is scored, where students lose marks, and how to prepare with a plan, not guesswork.",
     url: CANONICAL,
     siteName: "Admizz Education",
-    images: [{ url: "/images/og/stuyabroad.webp", alt: "Admizz Education" }],
+    images: [{ url: "/images/og/admizz-default.jpg", width: 1200, height: 630, alt: "Study abroad with Admizz Education" }],
     type: "website",
   },
 };

@@ -305,7 +305,7 @@ Defined via `@theme` in `src/app/globals.css`. Use class names directly (e.g. `b
 - **Content rules**: `docs/seo-content-rules.md`; `scripts/validate-content.mjs` fails the build if a repo-authored post breaks them
 - **Metadata**: every page exports `metadata: Metadata` with title, description, canonical, openGraph
 - **Structured data**: JSON-LD on high-value pages (country pages, blog posts)
-- **OG images**: `public/images/og/`
+- **OG images**: `public/images/og/`. Country pages `og/countries/`, city pages `og/cities/`, site default `og/admizz-default.jpg` (layout + any page without its own). All 1200x630 JPGs made by `python3 scripts/generate-og-images.py` (needs Pillow); add a new country/city to its lists, regenerate, commit the JPGs. `og/stuyabroad.webp` is the old stock default: kept for old shared links, no longer referenced by any page
 
 ---
 

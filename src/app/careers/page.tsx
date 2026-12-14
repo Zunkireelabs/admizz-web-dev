@@ -14,7 +14,14 @@ export const metadata: Metadata = {
       "Join Admizz Education and be part of a mission to democratize access to global education opportunities. Explore open positions.",
     url: "https://admizzeducation.com/careers",
     siteName: "Admizz Education",
-    images: ["/images/og/stuyabroad.webp"],
+    images: [
+      {
+        url: "/images/og/admizz-default.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Study abroad with Admizz Education",
+      },
+    ],
     type: "website",
   },
 };

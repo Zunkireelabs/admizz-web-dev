@@ -336,4 +336,12 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     title: "Abertay University Tuition Fees for International Students",
     description: "Abertay University tuition fees for international students (2027/28): undergraduates £16,950–£17,950/year, postgraduates £18,950–£19,950/year. Dundee-based.",
   },
+  "foreign-university-admission-from-nepal": {
+    title: "Standardized Test Prep for Nepali Students Applying Abroad",
+    description: "Learn how Nepali students prepare for GRE, GMAT, and SAT exams with Admizz Education. Get a 5-step guide, study timeline, and tips for university admission.",
+  },
+  "bpp-university-london-international-students-2027": {
+    title: "BPP University London: Courses, Fees, Admissions 2027",
+    description: "BPP University specializes in law, accounting, finance and business. Undergraduate fees from £11,000-£33,000/year. Multiple UK campuses. IELTS 6.0 required.",
+  },
 };
