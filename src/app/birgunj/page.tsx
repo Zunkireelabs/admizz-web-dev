@@ -11,7 +11,14 @@ export const metadata: Metadata = {
     description: birgunjData.meta.description,
     url: birgunjData.meta.canonical,
     siteName: "Admizz Education",
-    images: [birgunjData.meta.ogImage],
+    images: [
+      {
+        url: birgunjData.meta.ogImage,
+        width: 1200,
+        height: 630,
+        alt: birgunjData.meta.title,
+      },
+    ],
     type: "website",
   },
   twitter: {

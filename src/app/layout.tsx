@@ -61,7 +61,14 @@ export const metadata: Metadata = {
       "Dreaming of studying abroad? Admizz Education helps you explore top destinations, apply to global universities, and prepare for success.",
     url: "https://admizzeducation.com",
     siteName: "Admizz Education",
-    images: ["/images/og/stuyabroad.webp"],
+    images: [
+      {
+        url: "/images/og/admizz-default.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Study abroad with Admizz Education",
+      },
+    ],
     type: "website",
     locale: "en_US",
   },
@@ -70,7 +77,7 @@ export const metadata: Metadata = {
     title: "Admizz Education",
     description:
       "Dreaming of studying abroad? Admizz Education helps you explore top destinations, apply to global universities, and prepare for success.",
-    images: ["/images/og/stuyabroad.webp"],
+    images: ["/images/og/admizz-default.jpg"],
   },
 };
 

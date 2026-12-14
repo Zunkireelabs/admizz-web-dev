@@ -21,8 +21,8 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "Admizz Education helps students apply to universities in the UK, USA, Australia, Canada and New Zealand, with guidance on admission, visas and scholarships.",
   },
   "international-scholarships-for-nepalese-students": {
-    title: "Scholarships for Nepali Students: Who Can Apply",
-    description: "Who can apply for international scholarships from Nepal, why they matter and tips to strengthen your application. Support from Admizz Education.",
+    title: "Study Abroad Partner for Nepali Students | Scholarships",
+    description: "Discover scholarships abroad with just your GPA, no tests needed. Admizz Education guides Nepali students through applications, documents, visas, and pre-departure prep.",
   },
   "online-application-vs-application-through-direct-consultancy": {
     title: "Online Application vs Using an Education Consultancy",
@@ -335,5 +335,13 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
   "abertay-university-courses-fees-international-2027": {
     title: "Abertay University Tuition Fees for International Students",
     description: "Abertay University tuition fees for international students (2027/28): undergraduates £16,950–£17,950/year, postgraduates £18,950–£19,950/year. Dundee-based.",
+  },
+  "foreign-university-admission-from-nepal": {
+    title: "Standardized Test Prep for Nepali Students Applying Abroad",
+    description: "Learn how Nepali students prepare for GRE, GMAT, and SAT exams with Admizz Education. Get a 5-step guide, study timeline, and tips for university admission.",
+  },
+  "bpp-university-london-international-students-2027": {
+    title: "BPP University London: Courses, Fees, Admissions 2027",
+    description: "BPP University specializes in law, accounting, finance and business. Undergraduate fees from £11,000-£33,000/year. Multiple UK campuses. IELTS 6.0 required.",
   },
 };

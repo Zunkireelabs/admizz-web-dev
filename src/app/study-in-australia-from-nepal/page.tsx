@@ -18,7 +18,14 @@ export const metadata: Metadata = {
       "Study in Australia from Nepal: Student visa (subclass 500) fee, funds, English scores, work rights and scholarships for Nepali students, with official sources. Free advice from Admizz.",
     url: "https://admizzeducation.com/study-in-australia-from-nepal",
     siteName: "Admizz Education",
-    images: ["/images/og/stuyabroad.webp"],
+    images: [
+      {
+        url: "/images/og/admizz-default.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Study abroad with Admizz Education",
+      },
+    ],
     type: "website",
   },
 };
