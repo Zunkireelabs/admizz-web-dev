@@ -191,7 +191,7 @@ export const postSummaries: Record<string, string> = {
   "uk-it-graduate-jobs-visa-careers-2026":
     "The post's quick facts for UK IT graduates in 2026: starting salaries of £28,000-£45,000 a year, employment of about 85-90% within 15 months, a Skilled Worker salary threshold of £41,700 a year (2026), placement years available on many IT courses, and top IT universities Imperial, Edinburgh and UCL (QS 2026).",
   "uk-january-2027-intake-nepalese-students":
-    "Many UK universities still accept applications for a January 2027 start, but the window is short, with most deadlines in October and November. For visa applications from November 30, 2026, maintenance funds rise to £1,203 a month outside London and £1,570 in London, so the post advises applying by mid-November. A CAS deposit is £4,000 or 50-70% of tuition, and standard visa processing takes 3-8 weeks.",
+    "Many UK universities still accept applications for a January 2027 start, but the window is short, with most deadlines in October and November. For visa applications from November 30, 2026, maintenance funds rise to £1,203 a month outside London and £1,570 in London. A CAS deposit is £4,000 or 50-70% of tuition, and standard visa processing takes 3-8 weeks.",
   "uk-scholarships-financial-support-2026":
     "The post says most UK universities offer merit scholarships, early application discounts and excellence awards, with university merit scholarships reducing tuition by 10-50%. Most scholarship deadlines fall between November and February for the September intake, and Chevening is a fully funded Master's that requires 2+ years of work experience (apply August to November). A tuition deposit before CAS is typically £4,000.",
   "uk-student-visa-interview-guide-2026":

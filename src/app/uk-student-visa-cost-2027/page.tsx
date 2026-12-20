@@ -19,7 +19,7 @@ const post = {
     },
     {
       "heading": "A simple example (illustration only)",
-      "body": "Say you study outside London and your unpaid first-year tuition is £10,000 after your deposit. The funds you must show are:\n\n- Living costs: £10,827\n- Unpaid tuition: £10,000\n- **Total to show: £20,539 before November 30, 2026, or £20,827 from that date**\n\nYour visa application fee (£558) and health surcharge (£1,164 for a visa of 18 months or less) are paid separately, so the cash you spend on the application itself is **£1,722**. These numbers are an example, not a quote. Your own tuition will be different."
+      "body": "Say you study outside London and your unpaid first-year tuition is £10,000 after your deposit. The funds you must show are:\n\n- Living costs: £10,827\n- Unpaid tuition: £10,000\n- **Total to show: £20,827**\n\nYour visa application fee (£558) and health surcharge (£1,164 for a visa of 18 months or less) are paid separately, so the cash you spend on the application itself is **£1,722**. These numbers are an example, not a quote. Your own tuition will be different."
     },
     {
       "heading": "Other costs to plan for",
