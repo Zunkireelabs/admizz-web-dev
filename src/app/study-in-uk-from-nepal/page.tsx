@@ -124,8 +124,8 @@ const pageData: NepalVariantData = {
     {
       title: "Living & visa costs",
       rows: [
-        { category: "London", cost: "£1,529 / mo" },
-        { category: "Outside London", cost: "£1,171 / mo" },
+        { category: "London", cost: "£1,570 / mo" },
+        { category: "Outside London", cost: "£1,203 / mo" },
         { category: "Health surcharge", cost: "£776 / yr" },
       ],
     },
@@ -197,7 +197,7 @@ const pageData: NepalVariantData = {
     {
       question: "What are the living expenses in the UK?",
       answer:
-        "UKVI requires you to show £1,529 per month in London or £1,171 per month outside London, for up to 9 months, to cover accommodation, food, and transport. These rise to £1,570 and £1,203 for applications from November 30, 2026. Hold the funds for 28 consecutive days, with the 28-day period ending within 31 days before you apply. The funds should cover any course fees still due on your CAS plus living costs.",
+        "UKVI requires you to show £1,570 per month in London or £1,203 per month outside London, for up to 9 months, to cover accommodation, food, and transport, since November 30, 2026. Hold the funds for 28 consecutive days, with the 28-day period ending within 31 days before you apply. The funds should cover any course fees still due on your CAS plus living costs.",
     },
     {
       question: "What documents do I need for a UK student visa from Nepal?",

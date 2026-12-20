@@ -15,7 +15,7 @@ const post = {
     },
     {
       "heading": "Funds you must show",
-      "body": "- **UK:** £1,171 a month outside London or £1,529 in London for up to 9 months, held for 28 days. For applications from November 30, 2026 the amounts are £1,203 and £1,570. See our guide to the [UK student visa bank balance](/bank-balance-required-uk-student-visa-2027).\n- **USA:** the State Department asks you to show how you will pay for your studies. Your Form I-20 states the school's estimate of costs.\n- **Canada:** CAN$23,448 for living costs for one applicant on applications from September 1, 2026, plus first-year tuition and travel, according to [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html).\n- **Australia:** at least AUD 29,710, according to Study Australia, plus compulsory health cover (OSHC) for your whole stay."
+      "body": "- **UK:** £1,203 a month outside London or £1,570 in London for up to 9 months, held for 28 days, since November 30, 2026. See our guide to the [UK student visa bank balance](/bank-balance-required-uk-student-visa-2027).\n- **USA:** the State Department asks you to show how you will pay for your studies. Your Form I-20 states the school's estimate of costs.\n- **Canada:** CAN$23,448 for living costs for one applicant on applications from September 1, 2026, plus first-year tuition and travel, according to [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html).\n- **Australia:** at least AUD 29,710, according to Study Australia, plus compulsory health cover (OSHC) for your whole stay."
     },
     {
       "heading": "Rules that change the real cost",

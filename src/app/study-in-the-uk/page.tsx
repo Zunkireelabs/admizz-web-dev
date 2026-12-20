@@ -191,8 +191,8 @@ const ukData: CountryPageData = {
     { program: "Undergraduate", fee: "£11,000 – £20,000" },
     { program: "Postgraduate", fee: "£12,000 – £25,000" },
     { program: "MBA / Professional", fee: "£20,000 – £35,000+" },
-    { program: "Living Expenses (London)", fee: "£1,529 per month" },
-    { program: "Living Expenses (outside London)", fee: "£1,171 per month" },
+    { program: "Living Expenses (London)", fee: "£1,570 per month" },
+    { program: "Living Expenses (outside London)", fee: "£1,203 per month" },
     { program: "Health Surcharge (NHS)", fee: "£776 per year" },
   ],
   costNote:
@@ -211,7 +211,7 @@ const ukData: CountryPageData = {
   faqItems: [
     { question: "Is the UK a good place for international students?", answer: "Yes, the UK is one of the best study destinations due to its world-class universities, high-quality teaching, global recognition, and excellent career opportunities." },
     { question: "What are the requirements to study in the UK for international students?", answer: "You generally need academic transcripts, English proficiency scores (IELTS/PTE), a valid passport, Statement of Purpose, Letters of Recommendation, and proof of funds." },
-    { question: "How much does it cost to study in the UK?", answer: "Tuition fees typically range from £10,000 to £25,000 per year, depending on the course and university. For living costs, UKVI requires you to show £1,529 per month in London or £1,171 per month elsewhere, for up to 9 months. For applications from November 30, 2026, these rise to £1,570 and £1,203." },
+    { question: "How much does it cost to study in the UK?", answer: "Tuition fees typically range from £10,000 to £25,000 per year, depending on the course and university. For living costs, UKVI requires you to show £1,570 per month in London or £1,203 per month elsewhere, for up to 9 months, since November 30, 2026." },
     { question: "What IELTS score is required for UK universities?", answer: "Most universities require an overall IELTS score of 6.0–6.5, but some top programs may ask for 7.0 or higher." },
     { question: "Can I work while studying in the UK?", answer: "Yes. On a degree-level course you can usually work up to 20 hours per week during term time (10 hours for courses below degree level), and full-time during official holidays." },
     { question: "What is the UK student visa processing time?", answer: "If you apply from outside the UK, you will usually get a decision on your Student visa within 3 weeks." },
