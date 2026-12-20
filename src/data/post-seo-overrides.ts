@@ -29,8 +29,8 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "Compare applying online yourself with using an education consultancy: pros, cons and how to decide. Advice from Admizz Education.",
   },
   "london-metropolitan-university-fees-courses-international-2027": {
-    title: "London Met University Fees for International Students",
-    description: "London Met fees for international students: 2026–27 tuition starts from £19,500 (UG) and £20,000 (PG) a year, plus a £5,000 Bright Futures fee reduction.",
+    title: "London Metropolitan University: International Tuition Fees",
+    description: "Tuition fees for international students at London Metropolitan: from £19,500/year (UG), £20,000 (PG). Automatic £5,000 International Bright Futures scholarship.",
   },
   "university-of-west-london-courses-international-2027": {
     title: "University of West London January 2027 Intake & Courses",
