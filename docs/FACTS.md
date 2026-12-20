@@ -85,7 +85,7 @@ visa fees, blocked-account amounts, post-study work rules) live in each country'
 | New Zealand | | | |
 | South Korea | | | |
 | UAE | | | |
-| UK | 2026-10-29 | Claude (client review) | Graduate visa 18 months from 1 Jan 2027 (PhD 3 yrs), IHS £776/yr, living funds £1,529/month London and £1,171/month elsewhere (up to 9 months), eVisa replaces BRP, work 20 hrs degree level / 10 hrs below — all from GOV.UK. 685,000+ international students (HESA 2024/25). 165+ universities. Same facts applied to `study-in-uk-from-nepal`. |
+| UK | 2026-12-20 | Claude (official-source check, EDGEX-301) | Graduate visa 18 months from 1 Jan 2027 (PhD 3 yrs), IHS £776/yr, living funds £1,570/month London and £1,203/month outside London (up to 9 months, in force since 30 Nov 2026; source GOV.UK https://www.gov.uk/student-visa/money and HC 584 explanatory memorandum), eVisa replaces BRP, work 20 hrs degree level / 10 hrs below — all from GOV.UK. 685,000+ international students (HESA 2024/25). 165+ universities. Same facts applied to `study-in-uk-from-nepal`. |
 | USA | | | |
 
 ---
@@ -96,3 +96,4 @@ visa fees, blocked-account amounts, post-study work rules) live in each country'
 | 2026-10-28 | File created as an empty template. No facts entered yet. | |
 | 2026-10-29 | Added interim values for students placed, visa approval rate and scholarships (lowest value that was on the site). All pages now read them from `src/lib/admizz-stats.ts`. UK per-country facts reviewed against GOV.UK and HESA. | Claude |
 | 2026-10-29 | Removed visa approval rate and scholarship total from every page until Admizz confirms them. Slots replaced with “Free first consultation” and “ICEF accredited”. | Claude |
+| 2026-12-20 | UK living-cost funds set to the official GOV.UK figures: £1,570/month London, £1,203/month outside London (up to 9 months, in force since 30 Nov 2026). Old figures removed from the pages. | Claude (EDGEX-301) |
