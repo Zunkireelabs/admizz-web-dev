@@ -28,6 +28,10 @@ const post = {
     {
       "heading": "About This Post",
       "body": "By the Admizz Education Team"
+    },
+    {
+      "heading": "Sources",
+      "body": "- [Embassy of India, Kathmandu: Scholarships](https://www.indembkathmandu.gov.in/scholarship)\n- [Embassy of India, Kathmandu: General instructions for scholarship schemes](https://www.indembkathmandu.gov.in/general-instructions-for-scholarship-schemes)\n- [EduCanada: Scholarships for international applicants](https://www.educanada.ca/scholarships-bourses/non_can/index.aspx?lang=eng)"
     }
   ],
   "featuredImage": {

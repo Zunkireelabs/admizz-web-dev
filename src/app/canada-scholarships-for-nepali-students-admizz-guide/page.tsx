@@ -28,6 +28,10 @@ const post = {
     {
       "heading": "About This Post",
       "body": "By the Admizz Education Team"
+    },
+    {
+      "heading": "Sources",
+      "body": "- [EduCanada: Scholarships for international applicants](https://www.educanada.ca/scholarships-bourses/non_can/index.aspx?lang=eng)"
     }
   ],
   "featuredImage": {

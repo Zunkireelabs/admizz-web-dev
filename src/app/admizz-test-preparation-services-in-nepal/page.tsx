@@ -36,6 +36,10 @@ const post = {
     {
       "heading": "About This Post",
       "body": "By the Admizz Education Team"
+    },
+    {
+      "heading": "Sources",
+      "body": "- [IELTS: Official preparation resources](https://ielts.org/take-a-test/preparation-resources)\n- [ETS: Prepare for the TOEFL iBT test](https://www.ets.org/toefl/test-takers/ibt/prepare.html)"
     }
   ],
   "featuredImage": {
