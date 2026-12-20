@@ -196,7 +196,7 @@ const ukData: CountryPageData = {
     { program: "Health Surcharge (NHS)", fee: "£776 per year" },
   ],
   costNote:
-    "Living expenses are the UKVI funds requirement for up to 9 months. For applications from November 30, 2026, these rise to £1,570 per month in London and £1,203 per month outside London. Your total costs vary by city. London is higher; smaller cities are more budget friendly.",
+    "Living expenses are the UKVI funds requirement for up to 9 months. Since November 30, 2026, this is £1,570 per month in London and £1,203 per month outside London. Your total costs vary by city. London is higher; smaller cities are more budget friendly.",
   visaTitle: "UK Student Visa Process",
   visaIntro:
     "Applying for a UK Student visa becomes simple when you understand each step clearly. Below is a complete, easy-to-follow breakdown of the UK student visa process.",

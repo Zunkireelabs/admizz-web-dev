@@ -130,7 +130,7 @@ const pageData: NepalVariantData = {
       ],
     },
   ],
-  costNote: "Living costs: UKVI funds requirement for up to 9 months. For applications from November 30, 2026, these rise to £1,570 / mo in London and £1,203 / mo outside London. Source: GOV.UK, checked November 2026.",
+  costNote: "Living costs: UKVI funds requirement for up to 9 months. Since November 30, 2026, this is £1,570 / mo in London and £1,203 / mo outside London. Source: GOV.UK, checked November 2026.",
   scholarshipsTitle: "Funding you can apply for",
   scholarshipsIntro: "We check which of these you qualify for in your first consultation.",
   scholarships: [

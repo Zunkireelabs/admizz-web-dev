@@ -23,7 +23,7 @@ const post = {
     },
     {
       "heading": "Australia Student Visa Fees and Processing Time",
-      "body": "- **Visa application charge: from AUD 2,500** per application, for applications from July 1, 2026. It was AUD 2,000 before that date, and some groups are exempt. Nepal is not on the exempt list published by Study Australia. Check the [Home Affairs fees page](https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges) on the day you apply, because the fee can change.\n- **Processing time:** Home Affairs does not give a fixed timeframe. Processing times vary by applicant and are published on the Home Affairs website, so check the current time for your case.\n\nEarly application is strongly recommended to avoid last-minute delays. Apply as soon as your CoE, OSHC, English test result and finance documents are ready.\n\nFor the full breakdown of fee, funds and OSHC, read our [Australia Student visa fee, funds and OSHC guide](/australia-student-visa-cost-funds-2026-27-nepali-students)."
+      "body": "- **Visa application charge: from AUD 2,500** per application, for applications from July 1, 2026. Some groups are exempt. Nepal is not on the exempt list published by Study Australia. Check the [Home Affairs fees page](https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges) on the day you apply, because the fee can change.\n- **Processing time:** Home Affairs does not give a fixed timeframe. Processing times vary by applicant and are published on the Home Affairs website, so check the current time for your case.\n\nEarly application is strongly recommended to avoid last-minute delays. Apply as soon as your CoE, OSHC, English test result and finance documents are ready.\n\nFor the full breakdown of fee, funds and OSHC, read our [Australia Student visa fee, funds and OSHC guide](/australia-student-visa-cost-funds-2026-27-nepali-students)."
     },
     {
       "heading": "New Student Visa Rules From October 2, 2026",
@@ -84,7 +84,7 @@ const post = {
   "faqItems": [
     {
       "question": "How much is the Australia Student visa fee in 2026?",
-      "answer": "From AUD 2,500 per application for applications from July 1, 2026, up from AUD 2,000. Some groups are exempt, and Nepal is not on the exempt list published by Study Australia. Check the Home Affairs fees page on the day you apply."
+      "answer": "From AUD 2,500 per application for applications from July 1, 2026. Some groups are exempt, and Nepal is not on the exempt list published by Study Australia. Check the Home Affairs fees page on the day you apply."
     },
     {
       "question": "How much money do I need to show for an Australia Student visa?",
