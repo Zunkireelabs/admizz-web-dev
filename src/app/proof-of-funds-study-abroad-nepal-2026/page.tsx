@@ -11,7 +11,7 @@ const post = {
     },
     {
       "heading": "UK: monthly living costs held for 28 days",
-      "body": "For a Student visa, GOV.UK asks you to show living costs for up to 9 months: £1,171 a month outside London (£10,539) or £1,529 in London (£13,761) for applications before November 30, 2026. For applications from November 30, 2026 the amounts are £1,203 and £1,570 a month. The money must be held for 28 days, and you also show your unpaid first-year tuition. See our guides to the [UK bank balance](/bank-balance-required-uk-student-visa-2027) and the [28-day rule](/uk-student-visa-28-day-rule-Nepalese-students-2027)."
+      "body": "For a Student visa, GOV.UK asks you to show living costs for up to 9 months: £1,203 a month outside London (£10,827) or £1,570 in London (£14,130) since November 30, 2026. The money must be held for 28 days, and you also show your unpaid first-year tuition. See our guides to the [UK bank balance](/bank-balance-required-uk-student-visa-2027) and the [28-day rule](/uk-student-visa-28-day-rule-Nepalese-students-2027)."
     },
     {
       "heading": "Canada: CAN$23,448 plus tuition and travel",

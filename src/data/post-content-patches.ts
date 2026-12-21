@@ -9,7 +9,7 @@
 //    (3 years for PhD graduates).
 //  - UK Student visa fee GBP 558 and Immigration Health Surcharge GBP 776 a year
 //    (GOV.UK).
-//  - Living-cost funds GBP 1,529 a month in London and GBP 1,171 a month outside
+//  - Living-cost funds GBP 1,570 a month in London and GBP 1,203 a month outside
 //    London, up to 9 months (GOV.UK).
 //  - "Tier 4" is the old name for the Student route.
 //  - ICCR 2026-27 (Nepal): portal opened February 27, 2026; the Embassy of India extended the
@@ -47,7 +47,7 @@ export const postContentPatches: Record<string, PostPatchSet> = {
       },
       {
         find: "£1,334/month for living costs (up to 9 months, or £1,023/month outside London)",
-        replace: "£1,529/month in London for living costs (up to 9 months), or £1,171/month outside London (rising to £1,570 and £1,203 for applications from November 30, 2026)",
+        replace: "£1,570/month in London for living costs (up to 9 months), or £1,203/month outside London (since November 30, 2026)",
       },
     ],
   },
@@ -149,7 +149,7 @@ export const postContentPatches: Record<string, PostPatchSet> = {
       },
       {
         find: "Living costs: £1,334/month in London or £1,023/month outside London (for up to 9 months)",
-        replace: "Living costs: £1,529/month in London or £1,171/month outside London (for up to 9 months), rising to £1,570 and £1,203 for applications from November 30, 2026",
+        replace: "Living costs: £1,570/month in London or £1,203/month outside London (for up to 9 months), since November 30, 2026",
       },
       {
         find: "stay and work for up to 2 years after completing a degree.",
@@ -175,11 +175,11 @@ export const postContentPatches: Record<string, PostPatchSet> = {
     patches: [
       {
         find: "£1,334 per month × 9 months = £12,006",
-        replace: "£1,529 per month × 9 months = £13,761 (£1,570 × 9 = £14,130 for applications from November 30, 2026)",
+        replace: "£1,570 per month × 9 months = £14,130 (since November 30, 2026)",
       },
       {
         find: "£1,023 per month × 9 months = £9,207",
-        replace: "£1,171 per month × 9 months = £10,539 (£1,203 × 9 = £10,827 for applications from November 30, 2026)",
+        replace: "£1,203 per month × 9 months = £10,827 (since November 30, 2026)",
       },
     ],
   },
@@ -214,7 +214,7 @@ export const postContentPatches: Record<string, PostPatchSet> = {
       },
       {
         find: "(£1,334 per month for areas outside London, £1,483 for London)",
-        replace: "(£1,171 per month outside London, £1,529 for London; rising to £1,203 and £1,570 for applications from November 30, 2026)",
+        replace: "(£1,203 per month outside London, £1,570 for London; since November 30, 2026)",
       },
       {
         find: "(approximately £490)",
@@ -279,7 +279,7 @@ export const postContentPatches: Record<string, PostPatchSet> = {
     patches: [
       {
         find: "At least £1,334 per month for London and £1,023 per month for other cities",
-        replace: "At least £1,529 per month for London and £1,171 per month for other cities (rising to £1,570 and £1,203 for applications from November 30, 2026)",
+        replace: "At least £1,570 per month for London and £1,203 per month for other cities (since November 30, 2026)",
       },
       {
         find: "UK Student Visa (Tier 4) online",
@@ -552,7 +552,7 @@ export const postContentPatches: Record<string, PostPatchSet> = {
     patches: [
       {
         find: "<section class=\"section\" id=\"faq\">",
-        replace: "<section class=\"section\" id=\"visa-costs\">\n    <h2>UK Visa and Health Costs on Top of Tuition (checked November 2026)</h2>\n    <p>These come from GOV.UK and the Home Office fees table. Add them to your tuition and living costs:</p>\n    <ul>\n      <li><strong>Student visa fee:</strong> £558 to apply from outside the UK.</li>\n      <li><strong>Immigration Health Surcharge:</strong> £776 per year for students. No charge if you apply from outside the UK for 6 months or less; more than 6 months but under a year counts as a full year.</li>\n      <li><strong>Funds to show:</strong> your first year of tuition as shown on the CAS, plus living costs of £1,529 a month in London or £1,171 a month outside London for up to 9 months. These rise to £1,570 and £1,203 for applications from November 30, 2026. You must hold the money for at least 28 days in a row.</li>\n      <li><strong>Dependants:</strong> only research degree and government-sponsored students can bring them. GOV.UK lists £845 a month in London and £680 outside London in funds for dependants, and £558 each plus £776 a year for the health surcharge.</li>\n    </ul>\n    <p>Source: <a href=\"https://www.gov.uk/student-visa\" rel=\"noopener\">GOV.UK Student visa</a>. Fees change, so confirm them on GOV.UK before you pay.</p>\n  </section>\n\n  <section class=\"section\" id=\"faq\">",
+        replace: "<section class=\"section\" id=\"visa-costs\">\n    <h2>UK Visa and Health Costs on Top of Tuition (checked November 2026)</h2>\n    <p>These come from GOV.UK and the Home Office fees table. Add them to your tuition and living costs:</p>\n    <ul>\n      <li><strong>Student visa fee:</strong> £558 to apply from outside the UK.</li>\n      <li><strong>Immigration Health Surcharge:</strong> £776 per year for students. No charge if you apply from outside the UK for 6 months or less; more than 6 months but under a year counts as a full year.</li>\n      <li><strong>Funds to show:</strong> your first year of tuition as shown on the CAS, plus living costs of £1,570 a month in London or £1,203 a month outside London for up to 9 months, since November 30, 2026. You must hold the money for at least 28 days in a row.</li>\n      <li><strong>Dependants:</strong> only research degree and government-sponsored students can bring them. GOV.UK lists £845 a month in London and £680 outside London in funds for dependants, and £558 each plus £776 a year for the health surcharge.</li>\n    </ul>\n    <p>Source: <a href=\"https://www.gov.uk/student-visa\" rel=\"noopener\">GOV.UK Student visa</a>. Fees change, so confirm them on GOV.UK before you pay.</p>\n  </section>\n\n  <section class=\"section\" id=\"faq\">",
       },
       {
         find: "<h2>Frequently Asked Questions</h2>\n\n    ",
