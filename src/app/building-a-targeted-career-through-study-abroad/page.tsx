@@ -35,8 +35,8 @@ const post = {
     }
   ],
   "featuredImage": {
-    "url": "https://images.pexels.com/photos/8199557/pexels-photo-8199557.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "alt": "A student studying in a library with books and a laptop."
+    "url": "https://images.pexels.com/photos/9572661/pexels-photo-9572661.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "alt": "Two students studying together in a library."
   },
   "categories": [
     {
