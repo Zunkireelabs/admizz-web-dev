@@ -2044,6 +2044,132 @@
         }
       ],
       "style": "normal"
+    },
+    {
+      "_key": "aix339c18256",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix4df201de0",
+          "_type": "span",
+          "marks": [],
+          "text": "Matching Scholarships to Your Profile: Merit-Based and Need-Based Funding"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aixbe23cf4b5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixedf2e79f2",
+          "_type": "span",
+          "marks": [],
+          "text": "The UK gives international students two broad routes to funding, and knowing which one fits you shapes where you apply. Merit-based awards reward strong academic records: Oxford's Rhodes Scholarship and Clarendon Fund, Cambridge's Gates Cambridge and Vice-Chancellor's Awards, and Imperial's President's PhD Scholarships sit in this group. Need-based support is built differently, with schemes like LSE's Graduate Support Scheme and Undergraduate Support Scheme helping students who need the cost of study brought down."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aixb9c68450d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixe8711021b",
+          "_type": "span",
+          "marks": [],
+          "text": "At Admizz Education we help you read your own profile against these options before you commit to an application. That means lining up your grades, your course choice and your budget with the scholarships each university actually offers, so you spend time on the ones you have a real chance at rather than every form you can find."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix69233801c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix98b27df13",
+          "_type": "span",
+          "marks": [],
+          "text": "Undergraduate, Postgraduate or Research: Choosing the Right Study Level"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix571fe6270",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix8527b0a5a",
+          "_type": "span",
+          "marks": [],
+          "text": "UK universities take international students at three stages: undergraduate, postgraduate and research. Each stage asks for different preparation and points you toward different courses. If you want Medicine, Law, Humanities or Social Sciences, Oxford is a natural look. Engineering, Business, Arts and Sciences line up well with Cambridge, while Imperial leads in Engineering, Computer Science and Medicine, and LSE in Economics, Law, Finance and Politics."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix3e872894a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixa706513cc",
+          "_type": "span",
+          "marks": [],
+          "text": "Picking the level first makes the shortlist shorter and clearer. A research student weighing PhD funding will read Imperial's President's PhD Scholarships differently from an undergraduate comparing UCL's offerings in Architecture, Medicine, Arts and Education. We work through that choice with you so the course, the campus and the stage all point the same way."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aixc6a44463f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixb57b9b4bf",
+          "_type": "span",
+          "marks": [],
+          "text": "What a Smooth Admission Journey Looks Like"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix0bd37e015",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixae232db03",
+          "_type": "span",
+          "marks": [],
+          "text": "Applying to a UK university is a sequence, not a single step: choosing the right university, lining up scholarships, and handling the admission itself. Done out of order, it costs students time and sometimes a place. Done in order, it keeps the whole thing manageable even when you're applying from Nepal to a campus with peers from 150+ countries."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix61ee34377",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix56d36dab0",
+          "_type": "span",
+          "marks": [],
+          "text": "This is the part Admizz Education handles alongside you. We guide the university selection, the scholarship applications and the admission process from one desk, so you're not stitching together advice from several sources. UK degrees are valued by employers worldwide, and the point of a clean application is simple: get you into the course that carries that value."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
     }
   ],
   "featuredImage": {
