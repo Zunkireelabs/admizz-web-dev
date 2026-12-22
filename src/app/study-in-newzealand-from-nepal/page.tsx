@@ -200,6 +200,13 @@ const pageData: NepalVariantData = {
 
   ctaTitle: "Plan your New Zealand move with us",
   ctaContent: "Free first consultation with our New Zealand team, in person or on a call.",
+    extraSections: [
+      /* SEOAI:EXPAND:START */
+      { title: "Planning your February or July intake", intro: "New Zealand universities run two main intakes, February and July, so your start date sets the whole timeline. Immigration New Zealand advises students from Nepal to apply at least three months before travel, and the average wait sits around 2.5 weeks for universities and 4.5 weeks for polytechnics. Some steps take time on top of that. The chest X-ray with an INZ panel physician is needed for stays over six months, and a police certificate from Nepal Police applies if you are 17 or older and staying 24 months or more. Working back from your intake month, you want the offer of place and those documents sorted well ahead, not in the final weeks before you fly.", id: "planning-your-february-or-july-intake" },
+      { title: "How our counselors in Kathmandu, Birgunj and Janakpur help", intro: "You handle course choice, applications and your Fee Paying Student Visa with a counselor in person, at our offices in Kathmandu, Birgunj and Janakpur. We shortlist courses at approved education providers with you, then work through the offer letter that confirms your course, its length and the fees. From there the visa steps run in order: the chest X-ray in Nepal, the police certificate if it applies, and the online application with proof of funds and insurance. The consultation is free, and you can book it to start mapping universities and costs against your own profile.", id: "how-our-counselors-in-kathmandu-birgunj-and-janakpur-help" },
+      { title: "Work rights during study and after you graduate", intro: "New Zealand lets you work up to 25 hours a week during term, which helps with living costs while you study. After you finish, the Post Study Work Visa runs up to three years for graduates of a master's or doctorate completed in New Zealand. Bachelor's graduates get a visa matching the length of their study, again up to three years. That path, study, part-time work, then a few years of full-time work, is one of the main reasons Nepali students pick New Zealand, and it is worth factoring into your course choice from the start.", id: "work-rights-during-study-and-after-you-graduate" },
+      /* SEOAI:EXPAND:END */
+    ],
 };
 
 export default async function StudyInNewZealandFromNepalPage() {
