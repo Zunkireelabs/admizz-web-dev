@@ -717,6 +717,90 @@
       ],
       "markDefs": [],
       "style": "normal"
+    },
+    {
+      "_key": "aix66d472a42",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixa38e50bf6",
+          "_type": "span",
+          "marks": [],
+          "text": "When Your Program Needs More Than 6.5"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aixa481bd33e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix218fad544",
+          "_type": "span",
+          "marks": [],
+          "text": "The 6.5 overall band gets you through the door at most universities, but it isn't the whole story. Engineering, law, and healthcare-related fields often set higher language expectations. You can see it in the postgraduate numbers on this page: the University of Toronto, University of Waterloo, and Dalhousie University all ask for 7.0 overall, and York University ranges from 7.0 to 7.5. Before you lock in a target score, check the exact requirement for your program, not just the university's general minimum. A band that clears admission for one course can fall short for another at the same school."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix06fc7cbb0",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixd588fd92a",
+          "_type": "span",
+          "marks": [],
+          "text": "Applying After the Student Direct Stream Ended"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix7c26bbaf9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix0fdcd48a9",
+          "_type": "span",
+          "marks": [],
+          "text": "Your English score matters for the study permit too, not only the admission letter. The Student Direct Stream (SDS) closed on November 8, 2024, so everyone now applies through the regular study permit stream. That makes one step important: confirm the English score both your university and IRCC require before you submit anything. Requirements can differ between the two, so line them up early. The IRCC notice on the end of the SDS has the current details."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix2e95dff98",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixd58549541",
+          "_type": "span",
+          "marks": [],
+          "text": "Tests Canadian Universities Accept Besides IELTS"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aixa3bcc18cb",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix04431a639",
+          "_type": "span",
+          "marks": [],
+          "text": "IELTS Academic is the common choice, but it isn't the only one. Some Canadian universities also accept TOEFL, PTE Academic, or the Duolingo English Test. If you've already sat one of these, or you test better in a different format, it's worth checking whether your university counts it. Acceptance varies by institution and program, so verify the specific test and the minimum score that school will take before you book or register."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
     }
   ],
   "featuredImage": {

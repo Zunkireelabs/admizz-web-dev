@@ -57,7 +57,7 @@ export const postFaqSchemaOnly: Record<string, PostFaqSchemaItem[]> = {
     },
     {
       question: "How much money do I need to show in my bank account for the UK visa?",
-      answer: "You must show your remaining first-year tuition fees (after your CAS deposit) plus living cost evidence — £10,539 (NPR ~21.5 Lakhs) if studying outside London, or £13,761 (NPR ~28.1 Lakhs) if studying in London. For applications from November 30, 2026, these rise to £10,827 (NPR ~22.1 Lakhs) and £14,130 (NPR ~28.8 Lakhs). These funds must be held for 28 consecutive days before your application date. An education loan sanctioned letter from your bank is accepted in place of personal savings.",
+      answer: "You must show your remaining first-year tuition fees (after your CAS deposit) plus living cost evidence — £10,827 (NPR ~22.1 Lakhs) if studying outside London, or £14,130 (NPR ~28.8 Lakhs) if studying in London, for applications from November 30, 2026. These funds must be held for 28 consecutive days before your application date. An education loan sanctioned letter from your bank is accepted in place of personal savings.",
     },
     {
       question: "Is a 1-year Master's or a 3-year Bachelor's better value from Nepal?",
@@ -1095,7 +1095,7 @@ export const postFaqSchemaOnly: Record<string, PostFaqSchemaItem[]> = {
     },
     {
       question: "What visa funds do I need for London?",
-      answer: "At the London rate you need £1,529 per month now, rising to £1,570 from November 30, 2026, for up to nine months.",
+      answer: "At the London rate you need £1,570 per month since November 30, 2026, for up to nine months.",
     },
   ],
   "australia-student-visa-change-provider-apply-outside-2026": [
