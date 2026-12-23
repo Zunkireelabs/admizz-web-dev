@@ -23,7 +23,7 @@ const post = {
     },
     {
       "heading": "Step 5: Funds and the 28-day rule",
-      "body": "For applications made before November 30, 2026, GOV.UK sets the living-cost funds at **£1,171 a month outside London** and **£1,529 a month in London**, for up to 9 months (£10,539 or £13,761). **From November 30, 2026, they rise to £1,203 and £1,570 a month, which is £10,827 or £14,130 for 9 months.** The rate depends on the date you apply, not on the date of your CAS or bank statement, and most applicants for September 2027 will apply after November 30, 2026, so plan for the higher amounts. You also show the unpaid part of your first-year tuition.\n\nYou must hold the money for at least **28 days in a row**, and the end date of the 28-day period must be within 31 days of the date you apply, according to [GOV.UK](https://www.gov.uk/student-visa/money). Plan your account five to six weeks before you want to apply. Read our guides on the [bank balance you need](/bank-balance-required-uk-student-visa-2027) and the [28-day rule](/uk-student-visa-28-day-rule-Nepalese-students-2027)."
+      "body": "**Since November 30, 2026, GOV.UK sets the living-cost funds at £1,203 a month outside London and £1,570 a month in London, which is £10,827 or £14,130 for 9 months.** The rate depends on the date you apply, not on the date of your CAS or bank statement, and most applicants for September 2027 will apply after November 30, 2026, so plan for the higher amounts. You also show the unpaid part of your first-year tuition.\n\nYou must hold the money for at least **28 days in a row**, and the end date of the 28-day period must be within 31 days of the date you apply, according to [GOV.UK](https://www.gov.uk/student-visa/money). Plan your account five to six weeks before you want to apply. Read our guides on the [bank balance you need](/bank-balance-required-uk-student-visa-2027) and the [28-day rule](/uk-student-visa-28-day-rule-Nepalese-students-2027)."
     },
     {
       "heading": "Step 6: Tuberculosis test",
@@ -108,7 +108,7 @@ const post = {
     },
     {
       "question": "How much money do I need to show for a UK student visa?",
-      "answer": "For applications from November 30, 2026, you need £1,203 a month outside London or £1,570 a month in London for up to 9 months (£1,171 and £1,529 before that date), plus your unpaid first-year tuition, held for 28 days in a row."
+      "answer": "For applications from November 30, 2026, you need £1,203 a month outside London or £1,570 a month in London for up to 9 months, plus your unpaid first-year tuition, held for 28 days in a row."
     },
     {
       "question": "What English level do I need for a UK student visa?",

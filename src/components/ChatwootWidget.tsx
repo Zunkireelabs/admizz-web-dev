@@ -53,14 +53,26 @@ const ADMIZZ_CHAT_THEME = {
   online: true,
   onlineTitle: "Our counsellors are online",
   onlineSub: "Typically reply in a few minutes",
-  topics: ["Study in the UK", "Study in the USA", "Canada", "Australia", "Scholarships", "Visa help"],
+  topics: [
+    { title: "Study in the UK", sub: "Costs, intakes, IELTS", icon: "cap" },
+    { title: "Study in the USA", sub: "Universities, tests, visas", icon: "bank" },
+    { title: "Australia", sub: "Courses, part-time work", icon: "globe" },
+    { title: "Canada", sub: "Colleges, work after study", icon: "globe" },
+    { title: "Scholarships", sub: "Who gets one, how much", icon: "award" },
+    { title: "Visa help", sub: "Documents, interview, timeline", icon: "doc" },
+  ],
   link: { label: "Book a free consultation", sub: "Pick a time with a counsellor", url: "/register" },
-  // Ask how to reach the visitor before the first message, as the chat form did before: name and WhatsApp
-  // number required, email optional.
+  // The chat starts first; the AI then asks one detail after each answer: name, country, WhatsApp number (email is off).
   contact: {
     // Nepali numbers are typed without the country code; Chatwoot only accepts international ones.
     defaultCountryCode: "+977",
-    when: "before",
+    when: "after",
+    order: ["name", "country", "phone"],
+    ask: {
+      name: "By the way, what's your name?",
+      country: "Which country are you interested in?",
+      phone: "What's your WhatsApp number, so a counsellor can reach you?",
+    },
     name: { show: true, required: true },
     phone: { show: true, required: true },
     email: { show: true, required: false },
