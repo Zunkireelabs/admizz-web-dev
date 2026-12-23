@@ -7,7 +7,7 @@ const post = {
   "sections": [
     {
       "heading": "Student visa fee for 2026-27",
-      "body": "Planning to study in Australia from 2026-27? The student visa (subclass 500) has a few money rules you must understand before you pay any deposit.\n\nThis guide covers the visa fee, the minimum funds you must show, health cover (OSHC), the Genuine Student requirement, and what we can and cannot say about Nepal's assessment level.\n\nEvery figure below comes from the official Study Australia website, which is run by the Australian Government. Where we could not confirm a number, we say so and send you to Home Affairs.\n\nIf you are still choosing a country, start with our [study in Australia guide](/study-in-australia).\n\nThe student visa application charge went up on July 1, 2026. It moved from AUD 2,000 to **AUD 2,500**. Study Australia describes the fee as \"from AUD 2,500\" per application.\n\nSome applicants are exempt from the increase. These include some passport holders from ASEAN countries and Pacific island countries, and students applying for independent ELICOS or Non-Award courses. Nepal is not on the list of exempt countries published by Study Australia.\n\nThe fee can change again, so check the Home Affairs fees page on the day you apply. Do not rely on an old agent price list or a screenshot."
+      "body": "Planning to study in Australia from 2026-27? The student visa (subclass 500) has a few money rules you must understand before you pay any deposit.\n\nThis guide covers the visa fee, the minimum funds you must show, health cover (OSHC), the Genuine Student requirement, and what we can and cannot say about Nepal's assessment level.\n\nEvery figure below comes from the official Study Australia website, which is run by the Australian Government. Where we could not confirm a number, we say so and send you to Home Affairs.\n\nIf you are still choosing a country, start with our [study in Australia guide](/study-in-australia).\n\nThe student visa application charge went up on July 1, 2026. It is **AUD 2,500**. Study Australia describes the fee as \"from AUD 2,500\" per application.\n\nSome applicants are exempt from the increase. These include some passport holders from ASEAN countries and Pacific island countries, and students applying for independent ELICOS or Non-Award courses. Nepal is not on the list of exempt countries published by Study Australia.\n\nThe fee can change again, so check the Home Affairs fees page on the day you apply. Do not rely on an old agent price list or a screenshot."
     },
     {
       "heading": "Funds and OSHC: what you must show and cover",
@@ -59,7 +59,7 @@ const post = {
   "infoBox": [
     {
       "label": "Visa fee (from July 1, 2026)",
-      "value": "AUD 2,500 (was AUD 2,000)"
+      "value": "AUD 2,500"
     },
     {
       "label": "Minimum funds to show",
@@ -81,7 +81,7 @@ const post = {
   "faqItems": [
     {
       "question": "How much is the Australia student visa fee in 2026?",
-      "answer": "The student visa application charge increased from AUD 2,000 to AUD 2,500 on July 1, 2026. Some applicants are exempt, but Nepal is not on the published exempt list. Check the Home Affairs fees page before you pay."
+      "answer": "The student visa application charge increased to AUD 2,500 on July 1, 2026. Some applicants are exempt, but Nepal is not on the published exempt list. Check the Home Affairs fees page before you pay."
     },
     {
       "question": "How much money must I show for an Australia student visa?",

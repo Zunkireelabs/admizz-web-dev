@@ -51,7 +51,7 @@ const pageData: NepalVariantData = {
       title: "Australia Student Visa Fee, Funds and Health Cover",
       intro: "Check all three figures on the official sites on the day you apply, because they change.",
       bullets: [
-        "Visa application charge: AUD 2,500 from July 1, 2026, up from AUD 2,000. Nepal is not on the published exempt list.",
+        "Visa application charge: AUD 2,500 from July 1, 2026. Nepal is not on the published exempt list.",
         "Funds: Study Australia says you must show at least AUD 29,710 for living costs. You also show your tuition and travel costs, and the amounts for a partner or children differ, so check Home Affairs for your case.",
         "OSHC: you must hold adequate health cover for your whole stay, and the application is refused without proof of OSHC.",
         "Genuine Student requirement: applies to applications lodged on or after March 23, 2024. The form asks about your ties to family, community, employment and finances, and why you chose your course and Australia. Write your answers yourself.",

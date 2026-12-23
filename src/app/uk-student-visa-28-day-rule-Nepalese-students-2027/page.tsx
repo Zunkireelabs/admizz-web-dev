@@ -27,7 +27,7 @@ const post = {
   "publishedAt": "2026-10-05T02:30:00.000Z",
   "updatedAt": "2026-10-05T09:24:41Z",
   "description": "How the UK 28-day bank balance rule works for Nepali students: amounts, whose account counts, loan letters and the mistakes that cause refusals.",
-  "quickAnswer": "For a UK Student visa you must hold the required funds for 28 consecutive days, and the last day of that period must fall within 31 days of your application. The balance cannot dip below the required amount on any day. Maintenance is £1,171 a month outside London and £1,529 in London for up to 9 months, rising to £1,203 and £1,570 for applications from November 30, 2026, plus any unpaid first-year tuition.",
+  "quickAnswer": "For a UK Student visa you must hold the required funds for 28 consecutive days, and the last day of that period must fall within 31 days of your application. The balance cannot dip below the required amount on any day. Maintenance is £1,203 a month outside London and £1,570 in London for up to 9 months, since November 30, 2026, plus any unpaid first-year tuition.",
   "faqItems": [
     {
       "question": "Can my balance go below the amount on one day?",
