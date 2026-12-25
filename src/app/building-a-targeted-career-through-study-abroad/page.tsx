@@ -35,8 +35,8 @@ const post = {
     }
   ],
   "featuredImage": {
-    "url": "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "alt": "A close-up of a typewriter showcasing 'ARTIFICIAL INTELLIGENCE' on paper."
+    "url": "https://images.pexels.com/photos/9572661/pexels-photo-9572661.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "alt": "Two students studying together in a library."
   },
   "categories": [
     {
