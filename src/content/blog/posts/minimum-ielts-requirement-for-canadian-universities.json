@@ -801,6 +801,90 @@
       ],
       "markDefs": [],
       "style": "normal"
+    },
+    {
+      "_key": "aix993cb81b1",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixade3e5b2a",
+          "_type": "span",
+          "marks": [],
+          "text": "How Postgraduate Scores Differ from Undergraduate"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix7ba7cbf64",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixdecb608f9",
+          "_type": "span",
+          "marks": [],
+          "text": "The overall 6.5 band covers most programs, but the postgraduate column isn't the same everywhere. The University of Toronto, the University of Waterloo and Dalhousie University all ask for 7.0 overall at postgraduate level, and York University lists 7.0 to 7.5. The University of British Columbia, McGill and the University of Alberta stay at 6.5 overall for both undergraduate and postgraduate study. Whichever level you're applying to, plan for at least 6.0 in each of the four sections, since that individual minimum sits alongside the overall band."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix75060f9c4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix5ecf463d0",
+          "_type": "span",
+          "marks": [],
+          "text": "Programs That Ask for More"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aixb960090d5",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix39ce7639e",
+          "_type": "span",
+          "marks": [],
+          "text": "Requirements shift with the subject, not only the university. Engineering, law and healthcare-related fields often set higher language score expectations than the standard 6.5. Before you book a test date, check the exact band your chosen program lists rather than the university's general figure. If the two don't match, go with the higher one. Our team at Admizz can help you confirm the requirement for a specific course during a free consultation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aixa9e1f51c9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix5c71cbd4f",
+          "_type": "span",
+          "marks": [],
+          "text": "If IELTS Isn't Your Only Option"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix82f78dc5d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixa2a1654b3",
+          "_type": "span",
+          "marks": [],
+          "text": "IELTS Academic is the test most Canadian universities use, but it isn't the only one they accept. Some also take TOEFL, PTE Academic or Duolingo English. That gives you a fallback if the nearest IELTS centre is fully booked, or if you score better on a different test format. Accepted tests and their minimum scores are set by each university, so check the admissions page for your chosen school before you register for any exam."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
     }
   ],
   "featuredImage": {

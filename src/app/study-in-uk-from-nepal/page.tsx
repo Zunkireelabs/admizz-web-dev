@@ -254,6 +254,13 @@ const pageData: NepalVariantData = {
 
   ctaTitle: "Plan your UK move with us",
   ctaContent: "Free first consultation with our UK team, in person or on a call.",
+    extraSections: [
+      /* SEOAI:EXPAND:START */
+      { title: "Adding up your total cost", intro: "Tuition is the biggest line on the budget. Undergraduate courses run £11k to £20k a year, postgraduate £12k to £25k, and an MBA £20k and up. On top of that, UKVI asks you to show living costs for up to 9 months: £1,570 a month if you study in London, £1,203 a month outside it. Then add the Immigration Health Surcharge at £776 a year, which covers your NHS access while you're there. A one-year master's keeps the whole total lower, because you only pay a single year of tuition and living costs rather than two or three.", id: "adding-up-your-total-cost" },
+      { title: "Working while you study, and after you graduate", intro: "On a full-time degree-level course at an eligible university you can work up to 20 hours a week in term time and full time during the holidays. Part-time courses may carry no work permission at all, so check the rules before you enrol. After you finish a bachelor's or master's you can move onto the Graduate visa to stay and work. Apply by 31 December 2026 and it lasts two years; apply from 1 January 2027 and it's 18 months. PhD graduates get three years either way, and eligibility conditions apply.", id: "working-while-you-study-and-after-you-graduate" },
+      { title: "Planning your application with a counselor in Nepal", intro: "You can sit down with a counselor at our Kathmandu, Birgunj or Janakpur office to shortlist courses at UKVI-licensed universities and get your documents in order. That means your CAS, bank statements showing funds held for 28 days and ending within 31 days of applying, a TB test taken in Nepal, and proof of English at B2 for degree level. The first consultation is free and takes under a minute to book. Once your biometrics are done, a decision usually arrives within about three weeks, though that timing is never guaranteed.", id: "planning-your-application-with-a-counselor-in-nepal" },
+      /* SEOAI:EXPAND:END */
+    ],
 };
 
 export default async function StudyInUKFromNepalPage() {

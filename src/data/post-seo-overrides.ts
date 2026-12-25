@@ -21,20 +21,20 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "Admizz Education helps students apply to universities in the UK, USA, Australia, Canada and New Zealand, with guidance on admission, visas and scholarships.",
   },
   "international-scholarships-for-nepalese-students": {
-    title: "Study Abroad Partner for Nepali Students | Scholarships",
-    description: "Discover scholarships abroad with just your GPA, no tests needed. Admizz Education guides Nepali students through applications, documents, visas, and pre-departure prep.",
+    title: "Scholarships for Nepali Students: Study Abroad Schemes",
+    description: "International scholarships for Nepali students: cover tuition, living expenses, travel costs. Admizz helps with matching, applications, and visa guidance.",
   },
   "online-application-vs-application-through-direct-consultancy": {
     title: "Online Application vs Using an Education Consultancy",
     description: "Compare applying online yourself with using an education consultancy: pros, cons and how to decide. Advice from Admizz Education.",
   },
   "london-metropolitan-university-fees-courses-international-2027": {
-    title: "London Metropolitan University: International Tuition Fees",
-    description: "Tuition fees for international students at London Metropolitan: from £19,500/year (UG), £20,000 (PG). Automatic £5,000 International Bright Futures scholarship.",
+    title: "London Metropolitan: Fees for International Students 2026",
+    description: "London Met offers international student fees from £19,500 (UG) and £20,000 (PG). Get a £5,000 automatic scholarship. September, January, May intakes. IELTS 6.0.",
   },
   "university-of-west-london-courses-international-2027": {
-    title: "University of West London January 2027 Intake & Courses",
-    description: "University of West London January 2027 intake: bachelor's, master's, foundation programs in business, computing, hospitality. IELTS 6.0-6.5. Ealing & Brentford",
+    title: "University of West London January 2027 Intake Guide",
+    description: "Check January 2027 intake at University of West London. Find business, computing, hospitality, and media courses. IELTS 6.0-6.5. Campus: Ealing and Brentford.",
   },
   "study-abroad-from-nepal": {
     title: "Study Abroad from Nepal: Countries, Process & Support",
@@ -325,8 +325,8 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "Which country is best for Nepali students in 2026? Compare study destinations by tuition, post-study work visas, PR options and career opportunities.",
   },
   "university-of-east-london-courses-fees-international-2027": {
-    title: "University of East London Tuition Fees: International",
-    description: "University of East London tuition fees for international students in 2026/27: £16,020 a year undergraduate, £19,500 MBA, £17,400 PhD, plus £5,000 scholarships.",
+    title: "University of East London: Fees and Courses (2027)",
+    description: "University of East London: study abroad courses at Docklands and Stratford. Career-focused programs in business, engineering, law. Scholarships available.",
   },
   "uk-intake-timeline-nepalese-students-2027": {
     title: "UK Intake 2027: Timeline for Nepali Students | Admizz",
@@ -337,11 +337,11 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "Abertay University tuition fees for international students (2027/28): undergraduates £16,950–£17,950/year, postgraduates £18,950–£19,950/year. Dundee-based.",
   },
   "foreign-university-admission-from-nepal": {
-    title: "Standardized Test Prep for Nepali Students Applying Abroad",
-    description: "Learn how Nepali students prepare for GRE, GMAT, and SAT exams with Admizz Education. Get a 5-step guide, study timeline, and tips for university admission.",
+    title: "GRE, GMAT, and SAT Exam Prep for Nepali Students Abroad",
+    description: "Prepare for GRE, GMAT, and SAT exams as a Nepali student. Admizz Education offers a 5-step guide covering 3-6 months of prep with mock tests and expert support.",
   },
   "bpp-university-london-international-students-2027": {
-    title: "BPP University London: Courses, Fees, Admissions 2027",
-    description: "BPP University specializes in law, accounting, finance and business. Undergraduate fees from £11,000-£33,000/year. Multiple UK campuses. IELTS 6.0 required.",
+    title: "BPP University London: Courses, Fees & Entry Information",
+    description: "BPP University London: private university known for law, accounting, finance and business. Undergraduate fees from £11,000; postgraduate from £14,600.",
   },
 };
