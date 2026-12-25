@@ -5,6 +5,7 @@ Applies to every new blog post, answer page and comparison page. Enforced where 
 
 ## Facts
 - Every number, fee, date or rule comes from an official source (GOV.UK, IRCC, Home Affairs, DAAD, the embassy, the university). Link it in a **Sources** section.
+- A post that states no such fact (general advice, Admizz's own services) does not need a Sources section. The validator decides from the text. Checked sources to reuse are in `docs/official-sources.md`.
 - End the body with a "checked in <Month Year>" line. Fees and rules change, so say what to re-check and where.
 - Never invent statistics, rankings, reviews or student counts. Use only figures already approved on the site (for example the Google rating on the accreditation page).
 - Never make claims about named competitors. Comparison posts compare on criteria (licensing, fees in writing, visa refusal handling, university authorization, support after arrival), and Admizz is described honestly against those criteria.
