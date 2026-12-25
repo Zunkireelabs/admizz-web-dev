@@ -19,7 +19,7 @@ const post = {
     },
     {
       "heading": "The visa question, and getting advice that fits",
-      "body": "There's also the visa dimension. A student visa application is stronger when the chosen university and course clearly fit your academic history and goals. Applying somewhere purely because it was the path of least resistance can raise questions you'd rather avoid, and those questions tend to surface at the worst possible moment. This is where honest matching pays off. A general-purpose directory site or a large agency like IDP or AECC can hand you a long list of institutions, but a list isn't a decision. What moves you forward is advice that weighs your grades, budget, and target career against each specific course, and that's the work Admizz Education focuses on."
+      "body": "There's also the visa dimension. A student visa application is stronger when the chosen university and course clearly fit your academic history and goals. Applying somewhere purely because it was the path of least resistance can raise questions you'd rather avoid, and those questions tend to surface at the worst possible moment. This is where honest matching pays off. A directory site can hand you a long list of institutions, but a list isn't a decision. What moves you forward is advice that weighs your grades, budget, and target career against each specific course, and that's the work Admizz Education focuses on."
     },
     {
       "heading": "How Admizz Education helps you choose and apply",
@@ -35,8 +35,8 @@ const post = {
     }
   ],
   "featuredImage": {
-    "url": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "alt": "Abstract illustration of AI with silhouette head full of eyes, symbolizing observation and technology."
+    "url": "/images/blog/guide-to-studying-in-the-uk-1200.webp",
+    "alt": "Students in front of Big Ben and a UK university building"
   },
   "categories": [
     {
@@ -81,7 +81,7 @@ const post = {
 
 export const metadata: Metadata = {
   title: "Easiest UK Universities to Get Into: Admizz Guide",
-  description: "Wondering which UK universities are easiest to get into as an international student? Admizz Education explains entry requirements, realistic options, and how to apply.",
+  description: "Which UK universities are easiest to get into as an international student? Entry requirements, realistic options and how to apply, from Admizz Education.",
   alternates: { canonical: "https://admizzeducation.com/easiest-uk-universities-to-get-into-admizz-guide" },
 };
 
