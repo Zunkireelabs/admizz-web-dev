@@ -15,6 +15,28 @@ const sitemap = existsSync(join(ROOT, 'public/sitemap.xml'))
   ? readFileSync(join(ROOT, 'public/sitemap.xml'), 'utf8')
   : '';
 
+// Does a post state facts from outside Admizz (a fee, a rate, a date, a score, a visa rule, a big statistic)? Those need an official source; advice and our own services do not.
+// KEEP IN STEP with web_analytics server/lib/outside-facts.js, which decides the same thing before a post is sent here.
+const MONTH = '(?:January|February|March|April|May|June|July|August|September|October|November|December)';
+const COUNT = '(?:\\d+(?:\\.\\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|eighteen)';
+const FACTS = [
+  /[£$€₹]\s?\d|\b(?:NPR|INR|USD|GBP|AUD|CAD|NZD|EUR|CHF|Rs\.?)\s?\d/i,
+  /\d\s?(?:%|percent\b|per cent\b)/i,
+  new RegExp(`\\b${MONTH} \\d{1,4}\\b|\\b\\d{1,2} ${MONTH}\\b`),
+  new RegExp(`\\b${COUNT}(?:[ -]?(?:to|or|-|–) ?${COUNT})?[ -](?:hours?|days?|weeks?|months?|years?|bands?|points?)\\b`, 'i'),
+  /\b(?:IELTS|TOEFL|PTE|GRE|GMAT|SAT|TOPIK|GPA)\b[^.]{0,25}\d/,
+  /\brank(?:s|ed|ing|ings)?\b[^.]{0,40}\d/i,
+];
+const RULE_TOPIC = /\b(?:visas?|permits?|NOC|No Objection|immigration|embassy|work rules|sponsorship)\b/i;
+const RULE_WORD = /\b(?:must|requires?|required|needs?|needed|eligible|eligibility|allowed|mandatory|refus\w+|issue[sd]?)\b/i;
+const BIG_NUMBER = /\b\d{1,3}(?:,\d{3})+\b/;
+
+function statesOutsideFacts(text, brand = '') {
+  const plain = String(text || '').replace(/\]\([^)]*\)/g, ']').replace(/https?:\/\/\S+/g, '').replace(/[*_[\]]/g, '');
+  const own = new RegExp(`\\b(?:we|our${brand ? `|${brand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}` : ''})\\b`, 'i');
+  return plain.split(/(?<=[.!?])\s+|\n+/).some((s) => FACTS.some((re) => re.test(s)) || (RULE_TOPIC.test(s) && RULE_WORD.test(s)) || (BIG_NUMBER.test(s) && !own.test(s)));
+}
+
 // Posts published before these rules existed and not yet backfilled. NEVER add a new post here.
 const LEGACY_EXEMPT = new Set([]);
 
@@ -93,8 +115,11 @@ for (const entry of manifest) {
   if (!src.includes(`${SITE}/${slug}`)) {
     errors.push(`${file}: metadata canonical must be ${SITE}/${slug} (no trailing slash)`);
   }
-  if (!legacy && !/"heading"\s*:\s*"Sources"|<h2[^>]*>\s*Sources/i.test(body)) {
-    errors.push(`${file}: missing a "Sources" section (official sources are required)`);
+  // Only a post that states outside facts (fees, dates, scores, visa rules, statistics) needs sources. A post this script cannot read as text counts as one that does.
+  const texts = [...src.matchAll(/"(?:body|answer|quickAnswer)"\s*:\s*("(?:[^"\\]|\\.)*")/g)].map((m) => JSON.parse(m[1])).join('\n');
+  const needsSources = !texts || Boolean(bodyFile) || statesOutsideFacts(texts, 'Admizz');
+  if (!legacy && needsSources && !/"heading"\s*:\s*"Sources"|<h2[^>]*>\s*Sources/i.test(body)) {
+    errors.push(`${file}: missing a "Sources" section (the post states fees, dates, scores, visa rules or statistics)`);
   }
 
   // Only the <head> metadata counts; the on-page H1 ("title" in the post literal) may be longer.

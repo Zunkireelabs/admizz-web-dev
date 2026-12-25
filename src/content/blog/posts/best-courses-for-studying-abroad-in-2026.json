@@ -1265,6 +1265,39 @@
         }
       ],
       "style": "normal"
+    },
+    {
+      "_key": "aixeec04bdc4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixec283c056",
+          "_type": "span",
+          "marks": [],
+          "text": "Comparing the top 2026 course areas"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aixe463a1d60",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix52e715a90",
+          "_type": "span",
+          "marks": [],
+          "text": "If you're weighing one field against another, the differences come down to where the strongest programs sit and the roles they lead into. Here's how three of the most in-demand areas we track stack up, so you can match a course to the destination and career you actually want."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix1bdf8844f",
+      "_type": "rawHtml",
+      "html": "<div class=\"table-scroll\"><table class=\"elig-table\"><thead><tr><th>Course area</th><th>Example careers</th><th>Best destinations</th></tr></thead><tbody><tr><td>AI, Data Science &amp; Machine Learning</td><td>AI Engineer, Data Scientist, ML Developer, Robotics Researcher</td><td>USA, UK, Canada, Germany, Australia</td></tr><tr><td>Computer Science, Software Engineering &amp; IT</td><td>Cybersecurity, Cloud Computing, DevOps, IT Management, Web &amp; App Development</td><td>USA, UK, Canada, Australia, Ireland</td></tr><tr><td>Business, Management, MBA &amp; Analytics</td><td>Finance, FinTech, Digital Marketing, International Business</td><td>UK, USA, Canada, Australia, Europe, UAE</td></tr></tbody></table></div>"
     }
   ],
   "featuredImage": {
