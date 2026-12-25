@@ -11,7 +11,7 @@ const post = {
     },
     {
       "heading": "Step 1 and 2: Offer and CAS",
-      "body": "Choose your course and apply to the university. When you accept an offer and meet its conditions, the university issues your CAS. Many universities ask for a deposit first. A deposit you have already paid is deducted from the tuition you have to show later, so it is not an extra cost.\n\nYour GPA or marks matter at this stage. See our guide to the [GPA required to study in the UK from Nepal](/gpa-required-study-uk-from-nepal-2027), and the [intake timeline](/uk-intake-timeline-Nepalese-students-2027) for when to apply."
+      "body": "Choose your course and apply to the university. When you accept an offer and meet its conditions, the university issues your CAS. Many universities ask for a deposit first. A deposit you have already paid is deducted from the tuition you have to show later, so it is not an extra cost.\n\nYour GPA or marks matter at this stage. See our guide to the [GPA required to study in the UK from Nepal](/gpa-required-study-uk-from-nepal-2027), and the intake timeline for when to apply."
     },
     {
       "heading": "Step 3: English language",
