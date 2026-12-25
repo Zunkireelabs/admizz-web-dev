@@ -521,6 +521,8 @@ export default async function EducationPartnerInKathmanduPage() {
           </Link>
         </div>
       </section>
-    </main>
+    
+{/* SEOAI:INTERNALLINKS:START */}<div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: "<section class=\"not-prose py-14 md:py-20\" style=\"background:#F8F9FF\"><div class=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8\"><h2 class=\"text-[26px] font-bold text-left mb-3\" style=\"color:#0D1282;font-family:var(--font-rubik), sans-serif\">Related Articles</h2><p class=\"text-left text-[15px] max-w-2xl mx-auto mb-10\" style=\"color:#5a6275;line-height:1.7\">Explore more articles on similar topics — tips, guides, and expert advice to help you succeed.</p><div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6\"><a class=\"group bg-white rounded-2xl overflow-hidden border border-[#eef1f6] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg flex flex-col\" style=\"box-shadow:0 2px 12px rgba(0,0,0,0.04)\" href=\"https://admizzeducation.com/ai-in-universities-2026-assessment-integrity-international-students\"><div class=\"p-5 flex flex-col flex-1\"><h3 class=\"text-[16px] font-bold leading-snug mb-2 group-hover:text-[#1E6DEB] transition-colors line-clamp-2\" style=\"color:#0D1282\">Admission criteria of international universities</h3></div></a></div></div></section>" }} />{/* SEOAI:INTERNALLINKS:END */}
+</main>
   );
 }

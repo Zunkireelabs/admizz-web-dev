@@ -124,8 +124,8 @@ export const metadata: Metadata = {
     "NOC restricted countries Nepal",
     "NOC bank copy tuition payment"
   ],
-  title: "NOC for Study Abroad: Apply at noc.moest.gov.np (2026)",
-  description: "How the Nepal NOC works in 2026: apply online at noc.moest.gov.np, documents, restricted countries and levels not issued. Checked on the portal.",
+  title: "NOC Study Abroad: noc.moest.gov.np Application Guide",
+  description: "NOC is required by Nepal for students studying abroad. Apply at noc.moest.gov.np. Learn eligibility, restricted countries, and the application process.",
   alternates: {
     canonical: "https://admizzeducation.com/how-to-get-your-noc-from-nepal-for-study-abroad"
   },
