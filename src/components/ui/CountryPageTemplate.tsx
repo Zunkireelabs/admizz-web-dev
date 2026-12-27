@@ -543,7 +543,7 @@ export default function CountryPageTemplate({ data, blogPosts }: CountryPageTemp
                 <h2 className="text-xl md:text-2xl font-bold text-navy leading-tight" style={rubikFont}>
                   Planning to study in {data.countryName}?
                 </h2>
-                <p className="mt-2 text-base text-body leading-relaxed">
+                <p className="mt-2 text-[15px] text-body leading-relaxed">
                   Get a personal plan for universities, scholarships and your visa from our counselors.
                 </p>
                 <ul className="mt-6 grid gap-3">
