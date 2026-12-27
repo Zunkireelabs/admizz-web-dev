@@ -48,7 +48,7 @@ const whatWeOffer = [
 ];
 
 const ourExperience = [
-  "Admission criteria of international universities",
+  "AI in Universities 2026: What Students Must Know",
   "Visa officer expectations",
   "Common rejection reasons",
   "Scholarship eligibility frameworks",
