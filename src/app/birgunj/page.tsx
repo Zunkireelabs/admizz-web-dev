@@ -30,5 +30,8 @@ export const metadata: Metadata = {
 };
 
 export default function BirgunjPage() {
-  return <CityLandingTemplate data={birgunjData} />;
+  return <>
+{/* SEOAI:BREADCRUMBSCHEMA:START */}<div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: "<script type=\"application/ld+json\">{\"@type\":\"BreadcrumbList\",\"@context\":\"https://schema.org\",\"itemListElement\":[{\"item\":\"https://admizzeducation.com/\",\"name\":\"Home\",\"@type\":\"ListItem\",\"position\":1},{\"item\":\"https://admizzeducation.com/birgunj\",\"name\":\"Birgunj\",\"@type\":\"ListItem\",\"position\":2}]}</script>" }} />{/* SEOAI:BREADCRUMBSCHEMA:END */}
+<CityLandingTemplate data={birgunjData} />
+</>;
 }
