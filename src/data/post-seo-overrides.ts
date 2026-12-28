@@ -325,8 +325,8 @@ export const postSeoOverrides: Record<string, { title: string; description: stri
     description: "Which country is best for Nepali students in 2026? Compare study destinations by tuition, post-study work visas, PR options and career opportunities.",
   },
   "university-of-east-london-courses-fees-international-2027": {
-    title: "University of East London: Fees and Courses (2027)",
-    description: "University of East London: study abroad courses at Docklands and Stratford. Career-focused programs in business, engineering, law. Scholarships available.",
+    title: "University of East London Fees and Courses for 2027",
+    description: "University of East London 2026/27: Fees and courses for international students. Scholarships up to £5,000. Undergrad, MBA, PhD. September and January intakes.",
   },
   "uk-intake-timeline-nepalese-students-2027": {
     title: "UK Intake 2027: Timeline for Nepali Students | Admizz",
