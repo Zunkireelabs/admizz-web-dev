@@ -17,6 +17,12 @@ const post = {
       "heading": "After the offer",
       "body": "Read the conditions and deposit deadline before accepting. A UK university then issues a Confirmation of Acceptance for Studies, which you need for the [Student visa](https://www.gov.uk/student-visa). Keep emails and receipts in one folder."
     },
+      /* SEOAI:EXPAND:START */
+      { heading: "Comparing UK universities side by side", body: "When you weigh up UK universities for a masters, line each course up against the same four things: entry marks, the English requirement, the yearly fee and the location. Checking them in the same order stops one shiny prospectus from pulling your decision. UCAS explains how international students apply and what Nepali qualifications mean, so you can see which courses your marks actually reach before you commit time to a full application." },
+      { heading: "Choosing between the offers you receive", body: "Once offers come in, the comparison moves from marks and fees to conditions and dates. Read the conditions and the deposit deadline before you accept any single offer. If an offer is conditional, meet each condition by its deadline and send the university the proof it asks for. The UK university you finally accept issues a Confirmation of Acceptance for Studies, which you need for the Student visa, so the choice reaches further than tuition alone." },
+      { heading: "Where our counsellors fit in", body: "Admizz Education counsellors help you build a realistic shortlist and prepare a complete application, but the offer itself is decided by the university. When two courses look alike, we go back to the same facts: entry marks, English requirement, yearly fee and location. Write your own statement and name real reasons for choosing the course; our statement of purpose guide shows how to structure it so each application stands on its own." },
+      /* SEOAI:EXPAND:END */
+    
     {
       "heading": "Sources",
       "body": "- [UCAS: Applying to university as an international student](https://www.ucas.com/international/international-students)\n- [GOV.UK: Student visa](https://www.gov.uk/student-visa)"

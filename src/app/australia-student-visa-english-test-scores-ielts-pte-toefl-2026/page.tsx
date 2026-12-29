@@ -23,7 +23,7 @@ const post = {
     },
     {
       "heading": "Sources",
-      "body": "- [Federal Register of Legislation: Migration (English Language Tests and Evidence Exemptions for Subclass 500 (Student) Visas) Instrument 2025, Schedule 1](https://www.legislation.gov.au/F2025L00906/asmade/text)\n- [Study Australia: Language testing organizations](https://www.studyaustralia.gov.au/en/plan-your-move/language-testing-organisations)\n- [Study Australia: New English language tests approved for Student visa applications](https://www.studyaustralia.gov.au/en/tools-and-resources/news/new-english-language-tests-approved-for-student-visa-application)\n\nScores taken from Schedule 1 in October 2026. Rules change, so check the instrument and the Home Affairs Document Checklist Tool before you apply. This guide was checked in October 2026."
+      "body": "- [Federal Register of Legislation: Migration (English Language Tests and Evidence Exemptions for Subclass 500 (Student) Visas) Instrument 2025, Schedule 1](https://www.legislation.gov.au/F2025L00906/asmade/text)\n- [Study Australia: Language testing organizations](https://www.studyaustralia.gov.au/en/plan-your-move/language-testing-organisations)\n- Study Australia: New English language tests approved for Student visa applications\n\nScores taken from Schedule 1 in October 2026. Rules change, so check the instrument and the Home Affairs Document Checklist Tool before you apply. This guide was checked in October 2026."
     }
   ],
   "featuredImage": {

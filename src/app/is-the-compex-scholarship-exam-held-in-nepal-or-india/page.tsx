@@ -25,6 +25,12 @@ const post = {
       "heading": "About This Post",
       "body": "Website and content growth by [Zunkireelabs](https://zunkireelabs.com)."
     },
+      /* SEOAI:EXPAND:START */
+      { heading: "Where to Find the 2026 Exam Date", body: "There isn't a single fixed date you can memorise for every applicant. The exam date for COMPEX 2026-27 comes from two places: your admit card and the Embassy of India's notice for the cycle. The Embassy sends a link to download your admit card to the email ID you gave in your online application, and that admit card lists the schedule and arrangements. Its news section has also posted a revised exam schedule for COMPEX 2026-27, along with mock-test links and a notice about the admit card link. Read those documents rather than forum posts, since the schedule is set by the Embassy and can be revised." },
+      { heading: "Why the Schedule Can Shift Between Cycles", body: "Details change from one cycle to the next, so a date you saw in an earlier year may no longer hold. That is why the Embassy posted a revised exam schedule for COMPEX 2026-27 rather than leaving the old one up. Treat the latest notice and the date printed on your admit card as the final word. If you're unsure whether something you read online is current, check it against the COMPEX page and news section of the Embassy of India in Kathmandu before you act on it." },
+      { heading: "Deadlines That Sit Alongside the Exam Date", body: "Knowing the test date is only part of it. Make sure your Class XII results reach the Embassy within the timeline it states, because late results can cancel a candidature. Keep the email you registered active and check it regularly after you submit, then download the admit card as soon as the link arrives. If the Embassy provides a mock test, try it so the format is familiar before test day. Nomination by the Embassy, worth noting, does not guarantee admission to any Indian college or university." },
+      /* SEOAI:EXPAND:END */
+    
     {
       "heading": "Sources",
       "body": "- [Embassy of India](https://www.indembkathmandu.gov.in/complex)\n- [Embassy of India](https://indembkathmandu.gov.in/education/news/scholarship)"
