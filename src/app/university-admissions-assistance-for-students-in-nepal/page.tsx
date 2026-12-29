@@ -25,6 +25,12 @@ const post = {
       "heading": "About This Post",
       "body": "Website and content growth by [Zunkireelabs](https://zunkireelabs.com)."
     },
+      /* SEOAI:EXPAND:START */
+      { heading: "Building your university shortlist", body: "A shortlist starts with your goals and your results, not a long list of random names. We use those to narrow down courses and countries that actually fit, then point you at suitable universities to apply to. Admizz Education works with 100+ partner universities and colleges, so there's room to compare options on what matters to you. The first consultation is free, so you can test the plan before you commit to anything." },
+      { heading: "Getting your documents and personal statement ready", body: "Most of the real work sits in the paperwork. We help you prepare the application itself, write a personal statement that reads well, and gather the supporting documents each university asks for. Once that package is ready, we submit to the universities on your shortlist and follow up on the offers so nothing stalls while you wait." },
+      { heading: "Test preparation when a course asks for it", body: "Some courses and countries ask for a test score before they'll make an offer. Where that applies, we help with test preparation as part of the same plan, so it lines up with your deadlines instead of becoming a last-minute scramble. Our guide to test preparation courses in Nepal walks through IELTS, PTE, TOEFL, GRE and SAT and how our coaching works toward the score you need." },
+      /* SEOAI:EXPAND:END */
+    
     {
       "heading": "Sources",
       "body": "- [Student visa : Overview - GOV.UK](https://www.gov.uk/student-visa)\n- [International Student Life Cycle | Study in the States](https://studyinthestates.dhs.gov/students/get-started/international-student-life-cycle)"

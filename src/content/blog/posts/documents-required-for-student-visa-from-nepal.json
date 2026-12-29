@@ -1926,6 +1926,90 @@
       "style": "normal"
     },
     {
+      "_key": "aix6a4718e3c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix54ff35d89",
+          "_type": "span",
+          "marks": [],
+          "text": "English Language Requirements for UK Universities"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix44761bd8e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix280ec1b27",
+          "_type": "span",
+          "marks": [],
+          "text": "The English level you need depends on the university and course you apply to, so check the condition written on your offer. For the UK that offer comes as a CAS, and the accepted tests are the same ones listed above: IELTS, PTE, TOEFL and Duolingo for selected universities. Some students qualify for IELTS waivers depending on their academic background, which usually means prior study already taught and assessed in English. Confirm which test and score your university accepts before you book a sitting, because the standard varies from one institution to the next."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aixe84d14430",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixb7f7373b4",
+          "_type": "span",
+          "marks": [],
+          "text": "Showing Your Funds for a UK Student Visa"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix50c60498d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix0480c9db4",
+          "_type": "span",
+          "marks": [],
+          "text": "A UK application asks you to prove you can pay for tuition fees, living expenses and travel costs. The money also has to sit in the account long enough to count: the UK needs funds held for 28 consecutive days. You can show this with bank statements, an education loan sanction letter, fixed deposits or a sponsor affidavit from a parent or guardian. Keep the statement period and the balance clean, because a gap or a late top-up can hold up the decision."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix049346580",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixcd27d9282",
+          "_type": "span",
+          "marks": [],
+          "text": "How the Offer Document Changes by Destination"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix30e00371b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix73a4096e1",
+          "_type": "span",
+          "marks": [],
+          "text": "The core document list stays similar across countries, but the admission proof itself is named differently depending on where you apply. The UK issues a CAS, the USA issues an I-20, and Australia issues a COE, while Canada and Europe send a standard offer letter. Match the rest of your file to that document, and remember the funds rule shifts too: the UK, for example, wants your funds held for 28 consecutive days. Read your institution's instructions alongside this guide so nothing is missed."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
       "_key": "e375b26b8c42",
       "_type": "block",
       "children": [

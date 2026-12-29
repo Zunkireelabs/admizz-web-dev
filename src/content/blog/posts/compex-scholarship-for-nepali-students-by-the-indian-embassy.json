@@ -1407,6 +1407,90 @@
         }
       ],
       "style": "normal"
+    },
+    {
+      "_key": "aixdddbd632c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix6507719b8",
+          "_type": "span",
+          "marks": [],
+          "text": "COMPEX 2026 Key Dates to Watch"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix90b053b10",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix1230ee651",
+          "_type": "span",
+          "marks": [],
+          "text": "The scheme usually opens tentatively in April or May, but the exact window shifts each year with the Embassy's announcement. For the 2026-27 round, applications opened on August 27, 2026 and registration closed on September 10, 2026. Everything runs online only, so there's no paper form to post. Applications go through the official online link the Embassy of India provides at the time of the announcement, which is why it pays to check for the notice rather than rely on last year's calendar."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aix58b96cdd4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aixb64573b26",
+          "_type": "span",
+          "marks": [],
+          "text": "Age Limits for Applicants"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix9f2ef803d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix839001869",
+          "_type": "span",
+          "marks": [],
+          "text": "Age is counted as of 1st July of the current year, so work out your age against that date before you start the form. The minimum age is 16 years and the maximum is 23 years. If you fall inside that band and meet the academic requirements for your course, you're eligible to apply."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "aixe9b27c51e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix463bc08d3",
+          "_type": "span",
+          "marks": [],
+          "text": "Applying While You Wait for Your Class XII Results"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "aix51248c2e8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "aix598695179",
+          "_type": "span",
+          "marks": [],
+          "text": "You don't have to hold your final mark sheet to apply. Candidates who have already passed Class XII can apply, and so can those sitting the 2026 10+2 examination, in anticipation of their results. There's one firm condition: your results must reach the Embassy within three days of publication, or your candidature is likely to be cancelled. So if you apply early, keep your documents ready and send the results the moment they're out."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
     }
   ],
   "featuredImage": {

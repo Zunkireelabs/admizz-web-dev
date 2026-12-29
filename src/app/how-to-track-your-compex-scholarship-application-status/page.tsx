@@ -25,6 +25,12 @@ const post = {
       "heading": "About This Post",
       "body": "Website and content growth by [Zunkireelabs](https://zunkireelabs.com)."
     },
+      /* SEOAI:EXPAND:START */
+      { heading: "Where COMPEX deadline dates are posted", body: "The dates you need sit on the Embassy of India's website. Each stage carries its own dated notice in the news section, so you can see when applications open, when the qualifying test falls, and when nominations follow. Open the official pages at indembkathmandu.gov.in to confirm the latest details before you apply. One thing to watch: once you submit, no change or edit is allowed, so the first deadline is the one to get right." },
+      { heading: "Keep your email and mobile live through the whole cycle", body: "The Embassy sends admit-card links to your registered email, and it says candidates must keep a valid personal email ID and mobile number active until the process is complete. So don't switch either one mid-cycle. Check your inbox, including the spam folder, every few days after you apply, because a missed email can mean a missed stage." },
+      { heading: "What to do if a date looks wrong", body: "If a notice doesn't match what you expected, or you think you've missed a step, write to the contact address printed in the official notice and quote your application details. Keep a note of dates and a folder with your confirmation, admit card and uploaded documents so you can refer to them quickly. That record makes any query to the Embassy faster to settle." },
+      /* SEOAI:EXPAND:END */
+    
     {
       "heading": "Sources",
       "body": "- [Embassy of India](https://www.indembkathmandu.gov.in/complex)\n- [Embassy of India](https://indembkathmandu.gov.in/education/news/scholarship)"
